@@ -9400,6 +9400,20 @@
       "url": "https://t.me/raiznews/63496",
       "source": "Telegram / cs2news",
       "marked_at": "2026-11-29T14:02:15+03:00"
+    },
+    "hltv:hltvnews46098": {
+      "status": "skipped",
+      "title": "FUT defeat Astralis 2-0 to reach Stage 3",
+      "url": "https://www.hltv.org/news/46098/fut-defeat-astralis-2-0-to-reach-stage-3",
+      "source": "HLTV",
+      "marked_at": "2026-11-29T17:01:11+03:00"
+    },
+    "tg:acenewscs:17729": {
+      "status": "skipped",
+      "title": "👋 Китайский состав 🐵 Lynn Vision распущен!",
+      "url": "https://t.me/acenewscs/17729",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-11-29T17:01:11+03:00"
     }
   },
   "match_announcements": {

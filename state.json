@@ -9908,17 +9908,19 @@
     },
     "bo3:134418": {
       "seen": [
-        "match:start"
+        "match:start",
+        "match:finished"
       ],
-      "updated": "2026-11-29T10:31:03+03:00",
-      "match_status": "current"
+      "updated": "2026-11-29T11:22:08+03:00",
+      "match_status": "finished"
     },
     "bo3:134417": {
       "seen": [
-        "match:start"
+        "match:start",
+        "match:finished"
       ],
-      "updated": "2026-11-29T10:32:19+03:00",
-      "match_status": "current"
+      "updated": "2026-11-29T11:20:52+03:00",
+      "match_status": "finished"
     }
   },
   "tournament_announcements": {

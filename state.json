@@ -9856,6 +9856,20 @@
       ],
       "updated": "2026-11-29T10:22:09+03:00",
       "match_status": "finished"
+    },
+    "bo3:134418": {
+      "seen": [
+        "match:start"
+      ],
+      "updated": "2026-11-29T10:31:03+03:00",
+      "match_status": "current"
+    },
+    "bo3:134417": {
+      "seen": [
+        "match:start"
+      ],
+      "updated": "2026-11-29T10:32:19+03:00",
+      "match_status": "current"
     }
   },
   "tournament_announcements": {

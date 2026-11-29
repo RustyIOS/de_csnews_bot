@@ -9918,10 +9918,11 @@
     },
     "bo3:134420": {
       "seen": [
-        "match:start"
+        "match:start",
+        "match:finished"
       ],
-      "updated": "2026-11-29T11:32:30+03:00",
-      "match_status": "current"
+      "updated": "2026-11-29T13:10:48+03:00",
+      "match_status": "finished"
     },
     "bo3:134421": {
       "seen": [

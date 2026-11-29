@@ -9309,6 +9309,48 @@
       "url": "https://www.hltv.org/news/46091/nemiga-inch-past-100-thieves-into-2-1-pool-despite-device-masterclass",
       "source": "HLTV",
       "marked_at": "2026-11-29T11:01:31+03:00"
+    },
+    "dust2us:news80417": {
+      "status": "posted",
+      "title": "FalleN releases his thoughts on what needs to change for CS2 Majors, citing Dota 2 as his inspiration",
+      "url": "https://www.dust2.us/news/80417/fallen-releases-his-thoughts-on-what-needs-to-change-for-cs2-majors-citing-dota-2-as-his-inspiration",
+      "source": "Dust2.us",
+      "marked_at": "2026-11-29T11:11:51+03:00"
+    },
+    "tg:cs3news:20694": {
+      "status": "posted",
+      "title": "🌧 🇲🇳 SENZU снова УШЁЛ ИЗ СОЦСЕТЕЙ — прекратите хейт!",
+      "url": "https://t.me/cs3news/20694",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-11-29T11:13:06+03:00"
+    },
+    "dust2us:news80425": {
+      "status": "posted",
+      "title": "PGL Singapore Major HLTV MVP Award medal revealed",
+      "url": "https://www.dust2.us/news/80425/pgl-singapore-major-hltv-mvp-award-medal-revealed",
+      "source": "Dust2.us",
+      "marked_at": "2026-11-29T11:14:21+03:00"
+    },
+    "hltv:hltvnews46093": {
+      "status": "skipped",
+      "title": "NAVI go 2-1 as BO1s conclude in Singapore",
+      "url": "https://www.hltv.org/news/46093/navi-go-2-1-as-bo1s-conclude-in-singapore",
+      "source": "HLTV",
+      "marked_at": "2026-11-29T11:14:21+03:00"
+    },
+    "dust2us:news80433": {
+      "status": "skipped",
+      "title": "Liquid humbled by NAVI in PGL Major Singapore Round Three matchup",
+      "url": "https://www.dust2.us/news/80433/liquid-humbled-by-navi-in-pgl-major-singapore-round-three-matchup",
+      "source": "Dust2.us",
+      "marked_at": "2026-11-29T11:14:21+03:00"
+    },
+    "tg:cs3news:20700": {
+      "status": "skipped",
+      "title": "🇧🇾 Nemiga камбечат со счета 5-11 и остаются в одном матче от выхода в третью стадию 😎 PGL Major Singapore!",
+      "url": "https://t.me/cs3news/20700",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-11-29T11:14:21+03:00"
     }
   },
   "match_announcements": {

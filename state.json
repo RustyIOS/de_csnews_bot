@@ -9351,6 +9351,55 @@
       "url": "https://t.me/cs3news/20700",
       "source": "Telegram / cs3news",
       "marked_at": "2026-11-29T11:14:21+03:00"
+    },
+    "tg:cs2news:63489": {
+      "status": "skipped",
+      "title": "🇲🇳 Senzu удалил свой аккаунт после хейта от комьюнити.",
+      "url": "https://t.me/raiznews/63489",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-11-29T14:02:12+03:00"
+    },
+    "tg:cs2news:63494": {
+      "status": "posted",
+      "title": "«Мажор должен быть кульминацией сезона, а не продолжением бесконечной квалификации» — 🇺🇦 Миша Кейн захейтил систему проведения мейджора.",
+      "url": "https://t.me/raiznews/63494",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-11-29T14:02:15+03:00"
+    },
+    "hltv:hltvnews46094": {
+      "status": "skipped",
+      "title": "cobrazera on his second chance in MongolZ: \"I think I'm kind of lucky\"",
+      "url": "https://www.hltv.org/news/46094/cobrazera-on-his-second-chance-in-mongolz-i-think-im-kind-of-lucky",
+      "source": "HLTV",
+      "marked_at": "2026-11-29T14:02:15+03:00"
+    },
+    "hltv:hltvnews46097": {
+      "status": "skipped",
+      "title": "Revitalized G2 march past 1win into Stage 3",
+      "url": "https://www.hltv.org/news/46097/revitalized-g2-march-past-1win-into-stage-3",
+      "source": "HLTV",
+      "marked_at": "2026-11-29T14:02:15+03:00"
+    },
+    "hltv:hltvnews46095": {
+      "status": "skipped",
+      "title": "Eternal Fire eliminate Lynn Vision from PGL Major Singapore",
+      "url": "https://www.hltv.org/news/46095/eternal-fire-eliminate-lynn-vision-from-pgl-major-singapore",
+      "source": "HLTV",
+      "marked_at": "2026-11-29T14:02:15+03:00"
+    },
+    "tg:cs3news:20709": {
+      "status": "skipped",
+      "title": "👑 Весь сезон проигрывать в швейцарской системе чтобы на мейджоре наконец-то зажечься — так и надо!",
+      "url": "https://t.me/cs3news/20709",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-11-29T14:02:15+03:00"
+    },
+    "tg:cs2news:63496": {
+      "status": "skipped",
+      "title": "Ранее CEO китайской организации заявил, что состав распустят, если команда не сможет туда пробиться.",
+      "url": "https://t.me/raiznews/63496",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-11-29T14:02:15+03:00"
     }
   },
   "match_announcements": {

@@ -9575,6 +9575,34 @@
       "url": "https://t.me/raiznews/63552",
       "source": "Telegram / cs2news",
       "marked_at": "2026-11-30T14:01:30+03:00"
+    },
+    "hltv:hltvnews46109": {
+      "status": "posted",
+      "title": "Astralis beat The MongolZ for Stage 3 spot",
+      "url": "https://www.hltv.org/news/46109/astralis-beat-the-mongolz-for-stage-3-spot",
+      "source": "HLTV",
+      "marked_at": "2026-11-30T17:02:43+03:00"
+    },
+    "hltv:hltvnews46107": {
+      "status": "posted",
+      "title": "FlyQuest squeeze past Eternal Fire into 2-2 pool",
+      "url": "https://www.hltv.org/news/46107/flyquest-squeeze-past-eternal-fire-into-2-2-pool",
+      "source": "HLTV",
+      "marked_at": "2026-11-30T17:03:58+03:00"
+    },
+    "tg:cs2news:63567": {
+      "status": "skipped",
+      "title": "🔥 «Меня трясет!» — Anlelele трудно осознать, что он прошёл в топ-16 мажора.",
+      "url": "https://t.me/raiznews/63567",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-11-30T17:03:58+03:00"
+    },
+    "tg:cs2news:63561": {
+      "status": "skipped",
+      "title": "🇷🇺 FL1T вантапами соло защитил банан на пистолетке.",
+      "url": "https://t.me/raiznews/63561",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-11-30T17:03:58+03:00"
     }
   },
   "match_announcements": {

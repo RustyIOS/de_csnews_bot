@@ -9624,6 +9624,55 @@
       "url": "https://t.me/acenewscs/17754",
       "source": "Telegram / acenewscs",
       "marked_at": "2026-11-30T20:01:25+03:00"
+    },
+    "tg:cs3news:20810": {
+      "status": "skipped",
+      "title": "⚡️ 🇧🇷  Обновление рейтинга HLTV в честь продолжения карьеры профессора.",
+      "url": "https://t.me/cs3news/20810",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-11-30T23:01:17+03:00"
+    },
+    "hltv:hltvnews46118": {
+      "status": "posted",
+      "title": "FalleN to continue playing after 2026",
+      "url": "https://www.hltv.org/news/46118/fallen-to-continue-playing-after-2026",
+      "source": "HLTV",
+      "marked_at": "2026-11-30T23:01:28+03:00"
+    },
+    "hltv:hltvnews46105": {
+      "status": "skipped",
+      "title": "syph0: \"We don't have pressure at the Major like we didn't have pressure at PGL Masters\"",
+      "url": "https://www.hltv.org/news/46105/syph0-we-dont-have-pressure-at-the-major-like-we-didnt-have-pressure-at-pgl-masters",
+      "source": "HLTV",
+      "marked_at": "2026-11-30T23:01:28+03:00"
+    },
+    "hltv:hltvnews46104": {
+      "status": "skipped",
+      "title": "JT: \"We have higher aspirations\"",
+      "url": "https://www.hltv.org/news/46104/jt-we-have-higher-aspirations",
+      "source": "HLTV",
+      "marked_at": "2026-11-30T23:01:28+03:00"
+    },
+    "tg:cs3news:20816": {
+      "status": "skipped",
+      "title": "🇰🇿 syph0 ответил на слухи про переход в основной состав 🇷🇺 Spirit.",
+      "url": "https://t.me/cs3news/20816",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-11-30T23:01:28+03:00"
+    },
+    "dust2us:news80493": {
+      "status": "skipped",
+      "title": "Breaking: FalleN postpones retirement",
+      "url": "https://www.dust2.us/news/80493/breaking-fallen-postpones-retirement",
+      "source": "Dust2.us",
+      "marked_at": "2026-11-30T23:01:28+03:00"
+    },
+    "tg:cs2news:63597": {
+      "status": "skipped",
+      "title": "🇧🇷 Первый пост FalleN после анонса — обратился к жене и пообещал вернуть на Cobblestone",
+      "url": "https://t.me/raiznews/63597",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-11-30T23:01:28+03:00"
     }
   },
   "match_announcements": {

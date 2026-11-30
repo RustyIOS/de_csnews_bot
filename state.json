@@ -9540,6 +9540,41 @@
       "url": "https://t.me/raiznews/63524",
       "source": "Telegram / cs2news",
       "marked_at": "2026-11-30T11:01:22+03:00"
+    },
+    "hltv:hltvnews46106": {
+      "status": "skipped",
+      "title": "1win through to Stage 3 over Nemiga",
+      "url": "https://www.hltv.org/news/46106/1win-through-to-stage-3-over-nemiga",
+      "source": "HLTV",
+      "marked_at": "2026-11-30T14:01:26+03:00"
+    },
+    "dust2us:news80470": {
+      "status": "skipped",
+      "title": "Liquid bomb out of PGL Major Singapore with dismal performance against MIBR",
+      "url": "https://www.dust2.us/news/80470/liquid-bomb-out-of-pgl-major-singapore-with-dismal-performance-against-mibr",
+      "source": "Dust2.us",
+      "marked_at": "2026-11-30T14:01:29+03:00"
+    },
+    "hltv:hltvnews46103": {
+      "status": "skipped",
+      "title": "MIBR defeat Liquid to stay alive in Singapore",
+      "url": "https://www.hltv.org/news/46103/mibr-defeat-liquid-to-stay-alive-in-singapore",
+      "source": "HLTV",
+      "marked_at": "2026-11-30T14:01:30+03:00"
+    },
+    "tg:acenewscs:17746": {
+      "status": "skipped",
+      "title": "🫥 🌟 fame оправдал свой никнейм в матче с Nemigа",
+      "url": "https://t.me/acenewscs/17746",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-11-30T14:01:30+03:00"
+    },
+    "tg:cs2news:63552": {
+      "status": "skipped",
+      "title": "«Мы только-только разгоняемся» — 🇷🇺 BELCHONOKK после прохода в третью стадию",
+      "url": "https://t.me/raiznews/63552",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-11-30T14:01:30+03:00"
     }
   },
   "match_announcements": {

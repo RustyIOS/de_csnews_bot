@@ -9834,6 +9834,76 @@
       "url": "https://t.me/raiznews/63636",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-01T17:01:40+03:00"
+    },
+    "tg:cs2news:63669": {
+      "status": "skipped",
+      "title": "13 команд написали открытое письмо VALVE по поводу дохода от стикеров — HLTV",
+      "url": "https://t.me/raiznews/63669",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-01T20:01:50+03:00"
+    },
+    "tg:cs2news:63659": {
+      "status": "skipped",
+      "title": "🇲🇳 THE MONGOLZ ПОКИДАЮТ PGL SINGAPORE MAJOR!",
+      "url": "https://t.me/raiznews/63659",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-01T20:01:50+03:00"
+    },
+    "tg:cs2news:63667": {
+      "status": "skipped",
+      "title": "🥚 FalleN поднимет кубок мейджора в Сингапуре и красиво завершит продолжит карьеру — на такой исход БК дают 21% вероятности",
+      "url": "https://t.me/raiznews/63667",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-01T20:01:50+03:00"
+    },
+    "hltv:hltvnews46110": {
+      "status": "posted",
+      "title": "13 Singapore Major teams write letter to Valve over Major revenue system: \"We believe the current model is not sustainable\"",
+      "url": "https://www.hltv.org/news/46110/13-singapore-major-teams-write-letter-to-valve-over-major-revenue-system-we-believe-the-current-model-is-not-sustainable",
+      "source": "HLTV",
+      "marked_at": "2026-12-01T20:02:44+03:00"
+    },
+    "hltv:hltvnews46130": {
+      "status": "posted",
+      "title": "Europe secures 20 invites for Buenos Aires Major",
+      "url": "https://www.hltv.org/news/46130/europe-secures-20-invites-for-buenos-aires-major",
+      "source": "HLTV",
+      "marked_at": "2026-12-01T20:03:59+03:00"
+    },
+    "hltv:hltvnews46129": {
+      "status": "skipped",
+      "title": "NAVI rally from map pick loss to win Stage 2 decider against The MongolZ",
+      "url": "https://www.hltv.org/news/46129/navi-rally-from-map-pick-loss-to-win-stage-2-decider-against-the-mongolz",
+      "source": "HLTV",
+      "marked_at": "2026-12-01T20:03:59+03:00"
+    },
+    "tg:cs3news:20891": {
+      "status": "skipped",
+      "title": "😱 13 команд с мейджора написали Valve письмо по поводу текущей системы стикеров, — 🇩🇰 HLTV.",
+      "url": "https://t.me/cs3news/20891",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-01T20:03:59+03:00"
+    },
+    "tg:acenewscs:17787": {
+      "status": "skipped",
+      "title": "😳 На мажоре в Буэнос-Айресе сыграет 20 команд из Европы",
+      "url": "https://t.me/acenewscs/17787",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-01T20:03:59+03:00"
+    },
+    "tg:cs3news:20882": {
+      "status": "skipped",
+      "title": "😔 Траурный день для Азиатских и Американских команд — регионы лишились по одному слоту на мейджоре, Европа ликует, смотрим на итоговое распр",
+      "url": "https://t.me/cs3news/20882",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-01T20:03:59+03:00"
+    },
+    "tg:cs2news:63663": {
+      "status": "skipped",
+      "title": "🇲🇳 THE MONGOLZ ПОКИДАЮТ PGL SINGAPORE MAJOR!  🇲🇳1️⃣2️⃣🇪🇺 — NAVI проходят в основную стадию.",
+      "url": "https://t.me/raiznews/63663",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-01T20:03:59+03:00"
     }
   },
   "match_announcements": {

@@ -9729,6 +9729,83 @@
       "url": "https://www.dust2.us/news/80507/jt-i-wouldnt-say-its-a-successful-season-but-i-would-say-its-positive",
       "source": "Dust2.us",
       "marked_at": "2026-12-01T11:04:10+03:00"
+    },
+    "tg:acenewscs:17777": {
+      "status": "skipped",
+      "title": "🌱 FlyQuest прервали невероятный винстрик 🫙 100 Thieves на Dust2, который составлял 22 победы подряд.",
+      "url": "https://t.me/acenewscs/17777",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-01T14:01:19+03:00"
+    },
+    "tg:cs2news:63629": {
+      "status": "skipped",
+      "title": "⚡️ OG готовятся к закрытию состава — слух от 🌏 HLTV!",
+      "url": "https://t.me/raiznews/63629",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-01T14:01:19+03:00"
+    },
+    "tg:acenewscs:17775": {
+      "status": "skipped",
+      "title": "🤠 Aurora представили новую форму для 🇷🇴 PGL Singapore Major 2026 ",
+      "url": "https://t.me/acenewscs/17775",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-01T14:01:19+03:00"
+    },
+    "hltv:hltvnews46120": {
+      "status": "skipped",
+      "title": "Nemiga come back from 0-7 to secure Stage 3 spot over MIBR",
+      "url": "https://www.hltv.org/news/46120/nemiga-come-back-from-0-7-to-secure-stage-3-spot-over-mibr",
+      "source": "HLTV",
+      "marked_at": "2026-12-01T14:01:19+03:00"
+    },
+    "tg:cs3news:20839": {
+      "status": "skipped",
+      "title": "⚡️ 🇧🇷 FalleN больше не будет в таком стиле объявлять о завершении карьеры.",
+      "url": "https://t.me/cs3news/20839",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-01T14:01:19+03:00"
+    },
+    "hltv:hltvnews46122": {
+      "status": "posted",
+      "title": "Sources: OG set to release team",
+      "url": "https://www.hltv.org/news/46122/sources-og-set-to-release-team",
+      "source": "HLTV",
+      "marked_at": "2026-12-01T14:01:36+03:00"
+    },
+    "tg:cs2news:63623": {
+      "status": "posted",
+      "title": "🇷🇺 Aurora показали новые джерси специально для 🇸🇬 PGL Singapore Major 2026!",
+      "url": "https://t.me/raiznews/63623",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-01T14:02:52+03:00"
+    },
+    "tg:cs2news:63633": {
+      "status": "skipped",
+      "title": "🇦🇺 poiii не хватило миллиметра до еще одного ебанутого эйса!",
+      "url": "https://t.me/raiznews/63633",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-01T14:02:52+03:00"
+    },
+    "tg:acenewscs:17776": {
+      "status": "skipped",
+      "title": "🔴 🐚 OG готовятся к дизбанду — по слухам HLTV",
+      "url": "https://t.me/acenewscs/17776",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-01T14:02:52+03:00"
+    },
+    "tg:cs3news:20835": {
+      "status": "skipped",
+      "title": "🙂 «Они просто стоят, они ёбанные боты» — папа 🇳🇴 rain сказал всё, что думает о своих противниках",
+      "url": "https://t.me/cs3news/20835",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-01T14:02:52+03:00"
+    },
+    "tg:cs2news:63627": {
+      "status": "skipped",
+      "title": "🎙 «О решении FalleN узнали пару дней назад» — смогли поговорить с 🇧🇷 molodoy перед их стартом на мейджоре:",
+      "url": "https://t.me/raiznews/63627",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-01T14:02:52+03:00"
     }
   },
   "match_announcements": {

@@ -10093,6 +10093,48 @@
       "url": "https://t.me/raiznews/63777",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-02T17:04:17+03:00"
+    },
+    "hltv:hltvnews46144": {
+      "status": "posted",
+      "title": "MATYS on G2's struggles: \"It was really tough mentally; you start to question yourself, question everything\"",
+      "url": "https://www.hltv.org/news/46144/matys-on-g2s-struggles-it-was-really-tough-mentally-you-start-to-question-yourself-question-everything",
+      "source": "HLTV",
+      "marked_at": "2026-12-02T20:02:34+03:00"
+    },
+    "hltv:hltvnews46147": {
+      "status": "posted",
+      "title": "FURIA to face NAVI as round 2 matches are set",
+      "url": "https://www.hltv.org/news/46147/furia-to-face-navi-as-round-2-matches-are-set",
+      "source": "HLTV",
+      "marked_at": "2026-12-02T20:03:50+03:00"
+    },
+    "hltv:hltvnews46148": {
+      "status": "skipped",
+      "title": "FURIA start Major run with 2-0 victory over NIP",
+      "url": "https://www.hltv.org/news/46148/furia-start-major-run-with-2-0-victory-over-nip",
+      "source": "HLTV",
+      "marked_at": "2026-12-02T20:03:50+03:00"
+    },
+    "hltv:hltvnews46146": {
+      "status": "skipped",
+      "title": "Aurora off to losing start in Singapore after loss to 1win",
+      "url": "https://www.hltv.org/news/46146/aurora-off-to-losing-start-in-singapore-after-loss-to-1win",
+      "source": "HLTV",
+      "marked_at": "2026-12-02T20:03:50+03:00"
+    },
+    "tg:acenewscs:17825": {
+      "status": "skipped",
+      "title": "Prospects Showdown и CS.MONEY устраивают турнир с открытыми квалификациями! ",
+      "url": "https://t.me/acenewscs/17825",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-02T20:03:50+03:00"
+    },
+    "tg:cs2news:63784": {
+      "status": "skipped",
+      "title": "🇧🇷 YEKINDAR закончил красивым эйсом на банане.",
+      "url": "https://t.me/raiznews/63784",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-02T20:03:50+03:00"
     }
   },
   "match_announcements": {

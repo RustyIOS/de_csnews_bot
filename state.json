@@ -10023,6 +10023,41 @@
       "url": "https://www.hltv.org/news/46125/azr-the-talent-is-obviously-there-and-the-mentality-can-be-there-sometimes",
       "source": "HLTV",
       "marked_at": "2026-12-02T11:05:15+03:00"
+    },
+    "hltv:hltvnews46140": {
+      "status": "skipped",
+      "title": "FUT stun MOUZ to stay unbeaten in Singapore",
+      "url": "https://www.hltv.org/news/46140/fut-stun-mouz-to-stay-unbeaten-in-singapore",
+      "source": "HLTV",
+      "marked_at": "2026-12-02T14:01:18+03:00"
+    },
+    "tg:cs2news:63740": {
+      "status": "posted",
+      "title": "⚡ Valve были оштрафованы на 6 миллионов рублей московским судом!",
+      "url": "https://t.me/raiznews/63740",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-02T14:02:22+03:00"
+    },
+    "hltv:hltvnews46141": {
+      "status": "skipped",
+      "title": "Spirit move past Astralis in Singapore",
+      "url": "https://www.hltv.org/news/46141/spirit-move-past-astralis-in-singapore",
+      "source": "HLTV",
+      "marked_at": "2026-12-02T14:02:22+03:00"
+    },
+    "tg:csgo:9967": {
+      "status": "skipped",
+      "title": "⚡️STEAM ВПЕРВЫЕ БЫЛ ОШТРАФОВАН В РФ — 6 лямов рублей.",
+      "url": "https://t.me/csgo/9967",
+      "source": "Telegram / csgo",
+      "marked_at": "2026-12-02T14:02:22+03:00"
+    },
+    "tg:acenewscs:17806": {
+      "status": "skipped",
+      "title": "💀 Valve оштрафовали в России на 6 млн рублей",
+      "url": "https://t.me/acenewscs/17806",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-02T14:02:22+03:00"
     }
   },
   "match_announcements": {

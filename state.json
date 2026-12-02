@@ -10058,6 +10058,41 @@
       "url": "https://t.me/acenewscs/17806",
       "source": "Telegram / acenewscs",
       "marked_at": "2026-12-02T14:02:22+03:00"
+    },
+    "hltv:hltvnews46145": {
+      "status": "posted",
+      "title": "ESL announces 2029 circuit dates",
+      "url": "https://www.hltv.org/news/46145/esl-announces-2029-circuit-dates",
+      "source": "HLTV",
+      "marked_at": "2026-12-02T17:03:01+03:00"
+    },
+    "tg:cs3news:20977": {
+      "status": "posted",
+      "title": "🇪🇺 ENCE — ВСЁ.  КОНЕЦ ЭПОХИ.  Спустя 13 лет Совет директоров ENCE eSports Oy принял трудное решение подать заявление о банкротстве.  Нашим и",
+      "url": "https://t.me/cs3news/20977",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-02T17:04:17+03:00"
+    },
+    "hltv:hltvnews46143": {
+      "status": "skipped",
+      "title": "G2 stun Vitality in opening round of Stage 3",
+      "url": "https://www.hltv.org/news/46143/g2-stun-vitality-in-opening-round-of-stage-3",
+      "source": "HLTV",
+      "marked_at": "2026-12-02T17:04:17+03:00"
+    },
+    "tg:cs2news:63761": {
+      "status": "skipped",
+      "title": "🇷🇺 tN1R после лёгкой победы погнал покорять зальчик!",
+      "url": "https://t.me/raiznews/63761",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-02T17:04:17+03:00"
+    },
+    "tg:cs2news:63777": {
+      "status": "skipped",
+      "title": "🥶 Словесная перепалка между apEX и NertZ!",
+      "url": "https://t.me/raiznews/63777",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-02T17:04:17+03:00"
     }
   },
   "match_announcements": {

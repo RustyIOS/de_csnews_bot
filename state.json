@@ -10324,6 +10324,55 @@
       "url": "https://t.me/acenewscs/17841",
       "source": "Telegram / acenewscs",
       "marked_at": "2026-12-03T17:11:44+03:00"
+    },
+    "hltv:hltvnews46163": {
+      "status": "posted",
+      "title": "fr3nd leaves Wildcard as loan expires",
+      "url": "https://www.hltv.org/news/46163/fr3nd-leaves-wildcard-as-loan-expires",
+      "source": "HLTV",
+      "marked_at": "2026-12-03T20:02:07+03:00"
+    },
+    "hltv:hltvnews46164": {
+      "status": "posted",
+      "title": "G2 discontinues Ares academy project",
+      "url": "https://www.hltv.org/news/46164/g2-discontinues-ares-academy-project",
+      "source": "HLTV",
+      "marked_at": "2026-12-03T20:03:23+03:00"
+    },
+    "tg:cs2news:63897": {
+      "status": "posted",
+      "title": "🇪🇺 Vitality закрывают свой академический состав!  Проект просуществовал чуть больше 200 дней.",
+      "url": "https://t.me/raiznews/63897",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-03T20:04:38+03:00"
+    },
+    "hltv:hltvnews46165": {
+      "status": "skipped",
+      "title": "NIP send Aurora to 0-2 pool",
+      "url": "https://www.hltv.org/news/46165/nip-send-aurora-to-0-2-pool",
+      "source": "HLTV",
+      "marked_at": "2026-12-03T20:04:38+03:00"
+    },
+    "hltv:hltvnews46162": {
+      "status": "skipped",
+      "title": "FURIA beat NAVI after 21-2 run to enter 2-0 pool in Singapore",
+      "url": "https://www.hltv.org/news/46162/furia-beat-navi-after-21-2-run-to-enter-2-0-pool-in-singapore",
+      "source": "HLTV",
+      "marked_at": "2026-12-03T20:04:38+03:00"
+    },
+    "tg:cs2news:63899": {
+      "status": "skipped",
+      "title": "✍️ Подводим итоги второго игрового дня основной стадии 🇸🇬 PGL Major Singapore 2026!",
+      "url": "https://t.me/raiznews/63899",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-03T20:04:38+03:00"
+    },
+    "tg:acenewscs:17862": {
+      "status": "skipped",
+      "title": "🗿 G2 официально объявили о закрытии своей академии",
+      "url": "https://t.me/acenewscs/17862",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-03T20:04:38+03:00"
     }
   },
   "match_announcements": {

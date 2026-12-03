@@ -10843,10 +10843,11 @@
     },
     "bo3:134445": {
       "seen": [
-        "match:start"
+        "match:start",
+        "match:finished"
       ],
-      "updated": "2026-12-03T14:31:24+03:00",
-      "match_status": "current"
+      "updated": "2026-12-03T17:31:14+03:00",
+      "match_status": "finished"
     },
     "bo3:134442": {
       "seen": [

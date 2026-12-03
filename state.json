@@ -10247,6 +10247,48 @@
       "url": "https://www.hltv.org/news/46155/fut-march-into-2-0-pool-over-g2",
       "source": "HLTV",
       "marked_at": "2026-12-03T14:01:14+03:00"
+    },
+    "dust2us:news80595": {
+      "status": "posted",
+      "title": "ENCE brand reportedly sold to Swedish group for €100,000",
+      "url": "https://www.dust2.us/news/80595/ence-brand-reportedly-sold-to-swedish-group-for-100000",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-03T14:11:04+03:00"
+    },
+    "dust2us:news80591": {
+      "status": "posted",
+      "title": "FlyQuest RED players open to offers as team faces uncertain future",
+      "url": "https://www.dust2.us/news/80591/flyquest-red-players-open-to-offers-as-team-faces-uncertain-future",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-03T14:12:19+03:00"
+    },
+    "hltv:hltvnews46156": {
+      "status": "skipped",
+      "title": "Legacy beat BB to move into 1-1 pool",
+      "url": "https://www.hltv.org/news/46156/legacy-beat-bb-to-move-into-1-1-pool",
+      "source": "HLTV",
+      "marked_at": "2026-12-03T14:12:19+03:00"
+    },
+    "tg:acenewscs:17845": {
+      "status": "skipped",
+      "title": "\"За ⚽️ FUT интересно смотреть, а играть против них — страшно!\", — Аналитик Pimp удивлен игрой команды на мейджоре:",
+      "url": "https://t.me/acenewscs/17845",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-03T14:12:19+03:00"
+    },
+    "tg:acenewscs:17835": {
+      "status": "skipped",
+      "title": "🧐 Пользователь X подсчитал, что в этот раз игроки стали реже покупать пропуски на мейджор",
+      "url": "https://t.me/acenewscs/17835",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-03T14:12:19+03:00"
+    },
+    "dust2us:news80598": {
+      "status": "skipped",
+      "title": "Nemesis CEO: \"We aren't Real Madrid. There are no billion-dollar TV rights in esports\"",
+      "url": "https://www.dust2.us/news/80598/nemesis-ceo-we-arent-real-madrid-there-are-no-billion-dollar-tv-rights-in-esports",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-03T14:12:19+03:00"
     }
   },
   "match_announcements": {

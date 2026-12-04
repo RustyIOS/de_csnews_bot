@@ -10814,13 +10814,6 @@
     }
   },
   "live_events": {
-    "bo3:134429": {
-      "seen": [
-        "match:finished"
-      ],
-      "updated": "2026-12-01T11:10:52+03:00",
-      "match_status": "finished"
-    },
     "bo3:134431": {
       "seen": [
         "match:start",
@@ -10976,10 +10969,11 @@
     },
     "bo3:134453": {
       "seen": [
-        "match:start"
+        "match:start",
+        "match:finished"
       ],
-      "updated": "2026-12-04T10:31:01+03:00",
-      "match_status": "current"
+      "updated": "2026-12-04T12:50:57+03:00",
+      "match_status": "finished"
     },
     "bo3:134451": {
       "seen": [

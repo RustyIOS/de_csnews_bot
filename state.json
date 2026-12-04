@@ -10583,6 +10583,48 @@
       "url": "https://t.me/cs3news/21198",
       "source": "Telegram / cs3news",
       "marked_at": "2026-12-04T20:10:55+03:00"
+    },
+    "hltv:hltvnews46175": {
+      "status": "posted",
+      "title": "dem0n: \"Last [Major] we were missing the balls in important games; now we could show our balls\"",
+      "url": "https://www.hltv.org/news/46175/dem0n-last-major-we-were-missing-the-balls-in-important-games-now-we-could-show-our-balls",
+      "source": "HLTV",
+      "marked_at": "2026-12-04T23:02:01+03:00"
+    },
+    "hltv:hltvnews46177": {
+      "status": "posted",
+      "title": "gla1ve: \"There's no doubt that everyone on this team wants more than Stage 3\"",
+      "url": "https://www.hltv.org/news/46177/gla1ve-theres-no-doubt-that-everyone-on-this-team-wants-more-than-stage-3",
+      "source": "HLTV",
+      "marked_at": "2026-12-04T23:03:16+03:00"
+    },
+    "tg:cs2news:64026": {
+      "status": "posted",
+      "title": "«Финишировать в топ-16 это не позорно» — Дядя 🇦🇺 device подвел итоги мейджора для своей команды:",
+      "url": "https://t.me/raiznews/64026",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-04T23:04:32+03:00"
+    },
+    "dust2us:news80677": {
+      "status": "skipped",
+      "title": "ECL S52 Cup 4 Day 1: LAG and Overtake Sector secure reverse sweeps",
+      "url": "https://www.dust2.us/news/80677/ecl-s52-cup-4-day-1-lag-and-overtake-sector-secure-reverse-sweeps",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-04T23:04:32+03:00"
+    },
+    "hltv:hltvnews46170": {
+      "status": "skipped",
+      "title": "Krimbo: \"There's definitely some exhaustion, but this tournament is the dream of every CS player\"",
+      "url": "https://www.hltv.org/news/46170/krimbo-theres-definitely-some-exhaustion-but-this-tournament-is-the-dream-of-every-cs-player",
+      "source": "HLTV",
+      "marked_at": "2026-12-04T23:04:32+03:00"
+    },
+    "tg:cs2news:64027": {
+      "status": "skipped",
+      "title": "🇦🇺 «Мы ещё не готовы бороться за трофеи и всё в таком духе» — gla1ve справедливо оценил нынешний уровень 100 Thieves:",
+      "url": "https://t.me/raiznews/64027",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-04T23:04:32+03:00"
     }
   },
   "match_announcements": {

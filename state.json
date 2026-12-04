@@ -11014,10 +11014,11 @@
     },
     "bo3:134448": {
       "seen": [
-        "match:start"
+        "match:start",
+        "match:finished"
       ],
-      "updated": "2026-12-04T17:21:04+03:00",
-      "match_status": "current"
+      "updated": "2026-12-04T19:10:55+03:00",
+      "match_status": "finished"
     }
   },
   "tournament_announcements": {

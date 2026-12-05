@@ -11278,10 +11278,11 @@
     },
     "bo3:134460": {
       "seen": [
-        "match:start"
+        "match:start",
+        "match:finished"
       ],
-      "updated": "2026-12-05T11:12:03+03:00",
-      "match_status": "current"
+      "updated": "2026-12-05T14:10:52+03:00",
+      "match_status": "finished"
     },
     "bo3:134456": {
       "seen": [
@@ -11296,6 +11297,13 @@
         "match:start"
       ],
       "updated": "2026-12-05T13:50:52+03:00",
+      "match_status": "current"
+    },
+    "bo3:134457": {
+      "seen": [
+        "match:start"
+      ],
+      "updated": "2026-12-05T14:12:08+03:00",
       "match_status": "current"
     }
   },

@@ -10625,6 +10625,55 @@
       "url": "https://t.me/raiznews/64027",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-04T23:04:32+03:00"
+    },
+    "tg:csgo:9982": {
+      "status": "skipped",
+      "title": "🫣 КОНТРАБАНДА ОТ ГЕЙБА — старый собирался продавать НАСТОЯЩИЕ ножи кс в Steam.",
+      "url": "https://t.me/csgo/9982",
+      "source": "Telegram / csgo",
+      "marked_at": "2026-12-05T11:01:25+03:00"
+    },
+    "hltv:hltvnews46180": {
+      "status": "posted",
+      "title": "molodoy on FalleN's U-turn: \"He told us on the first day of the Major; everybody was shocked\"",
+      "url": "https://www.hltv.org/news/46180/molodoy-on-fallens-u-turn-he-told-us-on-the-first-day-of-the-major-everybody-was-shocked",
+      "source": "HLTV",
+      "marked_at": "2026-12-05T11:01:35+03:00"
+    },
+    "dust2us:news80685": {
+      "status": "skipped",
+      "title": "FURIA cruise to PGL Major Singapore Playoffs with fourth consecutive 3-0 Stage 3 Major performance",
+      "url": "https://www.dust2.us/news/80685/furia-cruise-to-pgl-major-singapore-playoffs-with-fourth-consecutive-3-0-stage-3-major-performance",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-05T11:01:35+03:00"
+    },
+    "dust2us:news80682": {
+      "status": "skipped",
+      "title": "100 Thieves eliminated 0-3 in Stage 3 of PGL Major Singapore",
+      "url": "https://www.dust2.us/news/80682/100-thieves-eliminated-0-3-in-stage-3-of-pgl-major-singapore",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-05T11:01:35+03:00"
+    },
+    "tg:cs2news:64052": {
+      "status": "skipped",
+      "title": "ПА-ПА-ПА-ПА — 🇷🇺 Spirit заготовили свой гимн на PGL Singapore Major 2026  Вдохновлялись легендарным «Seven Nation Army» от The White Stripes",
+      "url": "https://t.me/raiznews/64052",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-05T11:01:35+03:00"
+    },
+    "hltv:hltvnews46181": {
+      "status": "skipped",
+      "title": "Vitality secure playoffs after dominating NIP",
+      "url": "https://www.hltv.org/news/46181/vitality-secure-playoffs-after-dominating-nip",
+      "source": "HLTV",
+      "marked_at": "2026-12-05T11:01:35+03:00"
+    },
+    "tg:acenewscs:17904": {
+      "status": "skipped",
+      "title": "😎 🐝 Vitality — третьи участники плэй-офф PGL Major Singapore!",
+      "url": "https://t.me/acenewscs/17904",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-05T11:01:35+03:00"
     }
   },
   "match_announcements": {

@@ -10919,6 +10919,41 @@
       "url": "https://t.me/raiznews/64162",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-06T11:02:18+03:00"
+    },
+    "hltv:hltvnews46192": {
+      "status": "skipped",
+      "title": "NIP beat Legacy in triple OT to complete run from Stage 1 to the PGL Major Singapore playoffs",
+      "url": "https://www.hltv.org/news/46192/nip-beat-legacy-in-triple-ot-to-complete-run-from-stage-1-to-the-pgl-major-singapore-playoffs",
+      "source": "HLTV",
+      "marked_at": "2026-12-06T14:01:15+03:00"
+    },
+    "tg:cs2news:64173": {
+      "status": "skipped",
+      "title": "🇸🇪 NiP проходят в плей-офф 🇸🇬 PGL Singapore Major 2026!  🇪🇺2️⃣1️⃣🇧🇷 — Legacy покидают мейджор.",
+      "url": "https://t.me/raiznews/64173",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-06T14:01:15+03:00"
+    },
+    "tg:cs2news:64176": {
+      "status": "posted",
+      "title": "«Сейчас у всех нас просто буря эмоций» — встретили 🇸🇪 Xizt после сумасшедшего замеса с 🇧🇷 Legacy.",
+      "url": "https://t.me/raiznews/64176",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-06T14:02:17+03:00"
+    },
+    "tg:acenewscs:17945": {
+      "status": "posted",
+      "title": "📊 Во второй и третьей стадии в Аргентине 7 из 8 инвайтов получат команды из Европы:",
+      "url": "https://t.me/acenewscs/17945",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-06T14:03:32+03:00"
+    },
+    "tg:cs3news:21328": {
+      "status": "skipped",
+      "title": "🇪🇺 NINJAS IN PYJAMAS — ШЕСТАЯ КОМАНДА-УЧАСТНИЦА ПЛЕЙ-ОФФ!",
+      "url": "https://t.me/cs3news/21328",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-06T14:03:32+03:00"
     }
   },
   "match_announcements": {

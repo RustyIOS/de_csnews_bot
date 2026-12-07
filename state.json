@@ -11164,6 +11164,55 @@
       "url": "https://t.me/raiznews/64281",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-07T11:04:12+03:00"
+    },
+    "tg:acenewscs:17972": {
+      "status": "skipped",
+      "title": "⚡️ Замен в 👶 NAVI может не быть – рассказал Джеймс Бенкс",
+      "url": "https://t.me/acenewscs/17972",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-07T14:01:19+03:00"
+    },
+    "tg:cs3news:21414": {
+      "status": "skipped",
+      "title": "⚡️ 🇷🇴 PGL анонсировали ещё один турнир в Сингапуре на 2027 год",
+      "url": "https://t.me/cs3news/21414",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-07T14:01:19+03:00"
+    },
+    "hltv:hltvnews46203": {
+      "status": "posted",
+      "title": "Perfect World announce November 2028 event",
+      "url": "https://www.hltv.org/news/46203/perfect-world-announce-november-2028-event",
+      "source": "HLTV",
+      "marked_at": "2026-12-07T14:02:23+03:00"
+    },
+    "hltv:hltvnews46204": {
+      "status": "posted",
+      "title": "PGL Singapore announced for October 2027",
+      "url": "https://www.hltv.org/news/46204/pgl-singapore-announced-for-october-2027",
+      "source": "HLTV",
+      "marked_at": "2026-12-07T14:03:38+03:00"
+    },
+    "tg:acenewscs:17971": {
+      "status": "posted",
+      "title": "🤑 Falcons уже нашли замену 🇷🇺 kyousuke?",
+      "url": "https://t.me/acenewscs/17971",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-07T14:04:54+03:00"
+    },
+    "tg:cs2news:64292": {
+      "status": "skipped",
+      "title": "⚡️ b1t может перейти в 🇩🇰 Falcons!",
+      "url": "https://t.me/raiznews/64292",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-07T14:04:54+03:00"
+    },
+    "tg:cs2news:64288": {
+      "status": "skipped",
+      "title": "🇷🇺 donk показывает себя лучше всех в плей-офф мейджоров эпохи CS2!",
+      "url": "https://t.me/raiznews/64288",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-07T14:04:54+03:00"
     }
   },
   "match_announcements": {

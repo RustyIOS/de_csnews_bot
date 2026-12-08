@@ -11493,6 +11493,48 @@
       "url": "https://t.me/acenewscs/17998",
       "source": "Telegram / acenewscs",
       "marked_at": "2026-12-08T20:03:07+03:00"
+    },
+    "tg:cs2news:64331": {
+      "status": "skipped",
+      "title": "🇧🇷 Legacy переключились на luchov в качестве альтернативы insani — слухи от Dust2br",
+      "url": "https://t.me/raiznews/64331",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-08T23:01:23+03:00"
+    },
+    "steam:1851095567592272": {
+      "status": "posted",
+      "title": "Playoffs at the PGL Singapore Major",
+      "url": "https://store.steampowered.com/news/app/730/view/1851095567592272",
+      "source": "Counter-Strike 2 (Steam)",
+      "marked_at": "2026-12-08T23:01:59+03:00"
+    },
+    "dust2us:news80786": {
+      "status": "skipped",
+      "title": "ECL S52 Cup 4 Day 5 recap: Marsborne reverse sweep Without a Roof",
+      "url": "https://www.dust2.us/news/80786/ecl-s52-cup-4-day-5-recap-marsborne-reverse-sweep-without-a-roof",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-08T23:01:59+03:00"
+    },
+    "dust2us:news80790": {
+      "status": "skipped",
+      "title": "tatm stars as DETONATE outlast Swole Patrol to reach CROSSFIRE Season 7 consolidation final",
+      "url": "https://www.dust2.us/news/80790/tatm-stars-as-detonate-outlast-swole-patrol-to-reach-crossfire-season-7-consolidation-final",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-08T23:01:59+03:00"
+    },
+    "tg:acenewscs:18005": {
+      "status": "skipped",
+      "title": "🌟 Впервые в истории CS2 самый молодой игрок на мейджоре не вышел в единицу рейтинга. Ещё несколько фактов на эту тему:",
+      "url": "https://t.me/acenewscs/18005",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-08T23:01:59+03:00"
+    },
+    "tg:cs3news:21439": {
+      "status": "skipped",
+      "title": "🇷🇺 fame — уникальный случай, который участвовал в плей-офф всего однажды, но взял мейджор с первой попытки",
+      "url": "https://t.me/cs3news/21439",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-08T23:01:59+03:00"
     }
   },
   "match_announcements": {

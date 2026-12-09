@@ -11577,6 +11577,48 @@
       "url": "https://www.dust2.us/news/80797/crossfire-season-8-announced-with-12000-prizepool-expanded-68-team-cap",
       "source": "Dust2.us",
       "marked_at": "2026-12-09T11:04:41+03:00"
+    },
+    "hltv:hltvnews46211": {
+      "status": "posted",
+      "title": "Media: Alliance to bench roster",
+      "url": "https://www.hltv.org/news/46211/media-alliance-to-bench-roster",
+      "source": "HLTV",
+      "marked_at": "2026-12-09T14:01:22+03:00"
+    },
+    "hltv:hltvnews46213": {
+      "status": "posted",
+      "title": "ESL Pro League S25 moved to Stockholm",
+      "url": "https://www.hltv.org/news/46213/esl-pro-league-s25-moved-to-stockholm",
+      "source": "HLTV",
+      "marked_at": "2026-12-09T14:02:37+03:00"
+    },
+    "hltv:hltvnews46214": {
+      "status": "skipped",
+      "title": "HEROIC among teams to attend DraculaN S8",
+      "url": "https://www.hltv.org/news/46214/heroic-among-teams-to-attend-draculan-s8",
+      "source": "HLTV",
+      "marked_at": "2026-12-09T14:02:38+03:00"
+    },
+    "tg:acenewscs:18011": {
+      "status": "skipped",
+      "title": "👥 Alliance покинут CS после невыхода на мейджор, — HLTV",
+      "url": "https://t.me/acenewscs/18011",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-09T14:02:38+03:00"
+    },
+    "tg:cs2news:64338": {
+      "status": "skipped",
+      "title": "🇸🇪 Alliance оформят дизбанд из-за потери ключевого спонсора — слух от шведского портала fragbite.",
+      "url": "https://t.me/raiznews/64338",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-09T14:02:38+03:00"
+    },
+    "hltv:hltvnews46210": {
+      "status": "skipped",
+      "title": "FUT players are on 3/4 of lineups for Singapore Playoffs Fantasy",
+      "url": "https://www.hltv.org/news/46210/fut-players-are-on-3-4-of-lineups-for-singapore-playoffs-fantasy",
+      "source": "HLTV",
+      "marked_at": "2026-12-09T14:02:38+03:00"
     }
   },
   "match_announcements": {

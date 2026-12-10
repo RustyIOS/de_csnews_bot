@@ -11885,6 +11885,27 @@
       "url": "https://t.me/cs3news/21519",
       "source": "Telegram / cs3news",
       "marked_at": "2026-12-10T17:01:35+03:00"
+    },
+    "dust2us:news80861": {
+      "status": "skipped",
+      "title": "G2 and NAVI pick up 2-0 wins to kick off the PGL Major Singapore playoffs",
+      "url": "https://www.dust2.us/news/80861/g2-and-navi-pick-up-2-0-wins-to-kick-off-the-pgl-major-singapore-playoffs",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-10T20:01:20+03:00"
+    },
+    "hltv:hltvnews46225": {
+      "status": "skipped",
+      "title": "NAVI defeat FUT 2-0 to reach semis in Singapore",
+      "url": "https://www.hltv.org/news/46225/navi-defeat-fut-2-0-to-reach-semis-in-singapore",
+      "source": "HLTV",
+      "marked_at": "2026-12-10T20:01:20+03:00"
+    },
+    "tg:cs3news:21539": {
+      "status": "skipped",
+      "title": "🇪🇺 NAVI ВЫХОДЯТ В ПОЛУФИНАЛ 😎 PGL SINGAPORE MAJOR!",
+      "url": "https://t.me/cs3news/21539",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-10T20:01:20+03:00"
     }
   },
   "match_announcements": {

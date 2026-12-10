@@ -11815,6 +11815,76 @@
       "url": "https://t.me/csgo/10011",
       "source": "Telegram / csgo",
       "marked_at": "2026-12-10T14:03:07+03:00"
+    },
+    "hltv:hltvnews46219": {
+      "status": "skipped",
+      "title": "On the ground at PGL Major Singapore playoffs",
+      "url": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
+      "source": "HLTV",
+      "marked_at": "2026-12-10T17:01:22+03:00"
+    },
+    "tg:cs3news:21518": {
+      "status": "skipped",
+      "title": "🇪🇺 G2 — В ПОЛУФИНАЛЕ 😎 PGL SINGAPORE MAJOR!",
+      "url": "https://t.me/cs3news/21518",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-10T17:01:22+03:00"
+    },
+    "tg:cs3news:21517": {
+      "status": "skipped",
+      "title": "🇪🇺 G2 — В ПОЛУФИНАЛЕ 😎 PGL SINGAPORE MAJOR!",
+      "url": "https://t.me/cs3news/21517",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-10T17:01:22+03:00"
+    },
+    "tg:cs3news:21516": {
+      "status": "skipped",
+      "title": "🇪🇺 G2 — В ПОЛУФИНАЛЕ 😎 PGL SINGAPORE MAJOR!",
+      "url": "https://t.me/cs3news/21516",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-10T17:01:22+03:00"
+    },
+    "hltv:hltvnews46222": {
+      "status": "posted",
+      "title": "BLAST relocates Rio de Janeiro Open to Malta",
+      "url": "https://www.hltv.org/news/46222/blast-relocates-rio-de-janeiro-open-to-malta",
+      "source": "HLTV",
+      "marked_at": "2026-12-10T17:01:35+03:00"
+    },
+    "hltv:hltvnews46221": {
+      "status": "skipped",
+      "title": "G2 beat NIP to reach semi-finals in Singapore",
+      "url": "https://www.hltv.org/news/46221/g2-beat-nip-to-reach-semi-finals-in-singapore",
+      "source": "HLTV",
+      "marked_at": "2026-12-10T17:01:35+03:00"
+    },
+    "hltv:hltvnews46220": {
+      "status": "skipped",
+      "title": "Live updates from PGL Major Singapore quarter-finals",
+      "url": "https://www.hltv.org/news/46220/live-updates-from-pgl-major-singapore-quarter-finals",
+      "source": "HLTV",
+      "marked_at": "2026-12-10T17:01:35+03:00"
+    },
+    "tg:cs2news:64438": {
+      "status": "skipped",
+      "title": "📝 Срочно несите ему контракт до 2030 года!",
+      "url": "https://t.me/raiznews/64438",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-10T17:01:35+03:00"
+    },
+    "tg:acenewscs:18038": {
+      "status": "skipped",
+      "title": "🫡 Респект Мартину за сегодняшний хайлайт",
+      "url": "https://t.me/acenewscs/18038",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-10T17:01:35+03:00"
+    },
+    "tg:cs3news:21519": {
+      "status": "skipped",
+      "title": "🔥 Самый интересный матч сегодняшнего игрового дня, где академия 🇪🇺 NAVI впервые выйдя в плей-офф мейджора будет пытаться выбить основной сос",
+      "url": "https://t.me/cs3news/21519",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-10T17:01:35+03:00"
     }
   },
   "match_announcements": {

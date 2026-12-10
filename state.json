@@ -12206,10 +12206,11 @@
   "live_events": {
     "bo3:134467": {
       "seen": [
-        "match:start"
+        "match:start",
+        "match:finished"
       ],
-      "updated": "2026-12-10T12:01:25+03:00",
-      "match_status": "current"
+      "updated": "2026-12-10T14:10:50+03:00",
+      "match_status": "finished"
     }
   },
   "tournament_announcements": {

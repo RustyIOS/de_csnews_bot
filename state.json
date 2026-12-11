@@ -12487,8 +12487,9 @@
       "seen": [
         "match:start"
       ],
-      "updated": "2026-12-11T15:20:50+03:00",
-      "match_status": "current"
+      "updated": "2026-12-11T19:21:01+03:00",
+      "match_status": "current",
+      "score_hold_since": "2026-12-11T19:21:01+03:00"
     }
   },
   "tournament_announcements": {

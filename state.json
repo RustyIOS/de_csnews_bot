@@ -12448,10 +12448,11 @@
     },
     "bo3:134466": {
       "seen": [
-        "match:start"
+        "match:start",
+        "match:finished"
       ],
-      "updated": "2026-12-11T14:31:04+03:00",
-      "match_status": "current",
+      "updated": "2026-12-11T14:40:51+03:00",
+      "match_status": "finished",
       "score_hold_since": "2026-12-11T14:31:04+03:00"
     }
   },

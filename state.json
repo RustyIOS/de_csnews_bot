@@ -12277,6 +12277,62 @@
       "url": "https://t.me/acenewscs/18130",
       "source": "Telegram / acenewscs",
       "marked_at": "2026-12-12T17:02:12+03:00"
+    },
+    "tg:cs2news:64682": {
+      "status": "skipped",
+      "title": "📌 Сетка плей-офф PGL Major Singapore 2026 перед финальным днем.",
+      "url": "https://t.me/raiznews/64682",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-12T20:01:19+03:00"
+    },
+    "tg:cs3news:21717": {
+      "status": "skipped",
+      "title": "🇧🇷 FURIA — ВТОРОЙ ФИНАЛИСТ 😎 PGL SINGAPORE MAJOR!",
+      "url": "https://t.me/cs3news/21717",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-12T20:01:19+03:00"
+    },
+    "hltv:hltvnews46238": {
+      "status": "posted",
+      "title": "FURIA reach second consecutive Major final with 2-0 victory over 1win",
+      "url": "https://www.hltv.org/news/46238/furia-reach-second-consecutive-major-final-with-2-0-victory-over-1win",
+      "source": "HLTV",
+      "marked_at": "2026-12-12T20:02:25+03:00"
+    },
+    "hltv:hltvnews46236": {
+      "status": "skipped",
+      "title": "sAw on Major success: \"I don't think you should judge the team by one tournament\"",
+      "url": "https://www.hltv.org/news/46236/saw-on-major-success-i-dont-think-you-should-judge-the-team-by-one-tournament",
+      "source": "HLTV",
+      "marked_at": "2026-12-12T20:02:25+03:00"
+    },
+    "hltv:hltvnews46237": {
+      "status": "skipped",
+      "title": "B1ad3: \"It's always good to have this bracket. And we all know that finals are a different battlefield\"",
+      "url": "https://www.hltv.org/news/46237/b1ad3-its-always-good-to-have-this-bracket-and-we-all-know-that-finals-are-a-different-battlefield",
+      "source": "HLTV",
+      "marked_at": "2026-12-12T20:02:25+03:00"
+    },
+    "hltv:hltvnews46234": {
+      "status": "skipped",
+      "title": "The PGL Major Singapore semi-finals as they happened",
+      "url": "https://www.hltv.org/news/46234/the-pgl-major-singapore-semi-finals-as-they-happened",
+      "source": "HLTV",
+      "marked_at": "2026-12-12T20:02:25+03:00"
+    },
+    "tg:cs3news:21719": {
+      "status": "skipped",
+      "title": "🇧🇷 FURIA — ВТОРОЙ ФИНАЛИСТ 😎 PGL SINGAPORE MAJOR!  🇷🇺 The One уже завтра сыграют матч за третье место vs. 🇪🇺 G2.",
+      "url": "https://t.me/cs3news/21719",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-12T20:02:25+03:00"
+    },
+    "tg:cs2news:64683": {
+      "status": "skipped",
+      "title": "👑 Батя FalleN вышел в свой 4-й финал мейджора!",
+      "url": "https://t.me/raiznews/64683",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-12T20:02:25+03:00"
     }
   },
   "match_announcements": {

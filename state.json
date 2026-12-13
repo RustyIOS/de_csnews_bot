@@ -12396,6 +12396,55 @@
       "url": "https://t.me/acenewscs/18147",
       "source": "Telegram / acenewscs",
       "marked_at": "2026-12-12T23:02:40+03:00"
+    },
+    "tg:csgo:10030": {
+      "status": "skipped",
+      "title": "СМОТРИМ ГРЯЗЮКУ: ФИНАЛ NAVI vs FURIA!",
+      "url": "https://t.me/csgo/10030",
+      "source": "Telegram / csgo",
+      "marked_at": "2026-12-13T11:01:13+03:00"
+    },
+    "dust2us:news80949": {
+      "status": "posted",
+      "title": "Lotus reforms with new quintet",
+      "url": "https://www.dust2.us/news/80949/lotus-reforms-with-new-quintet",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-13T11:02:04+03:00"
+    },
+    "dust2us:news80948": {
+      "status": "posted",
+      "title": "FRAG Miami 3 announced with an up to $25,000 prizepool!",
+      "url": "https://www.dust2.us/news/80948/frag-miami-3-announced-with-an-up-to-25000-prizepool",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-13T11:03:20+03:00"
+    },
+    "dust2us:news80947": {
+      "status": "posted",
+      "title": "ESL Challenger League S52 NA Finals team list set",
+      "url": "https://www.dust2.us/news/80947/esl-challenger-league-s52-na-finals-team-list-set",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-13T11:04:35+03:00"
+    },
+    "tg:cs3news:21748": {
+      "status": "skipped",
+      "title": "👀 Разработчики готовят уже много больших обновлений на 2027 год... обновление файлов локализации там и много всего прочего.",
+      "url": "https://t.me/cs3news/21748",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-13T11:04:35+03:00"
+    },
+    "tg:cs2news:64706": {
+      "status": "skipped",
+      "title": "🔥 ФИНАЛ PGL SINGAPORE MAJOR УЖЕ СЕГОДНЯ",
+      "url": "https://t.me/raiznews/64706",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-13T11:04:35+03:00"
+    },
+    "tg:cs3news:21752": {
+      "status": "skipped",
+      "title": "😔 Просто должны были сыграть чуть лучше — 🇧🇦 huNter- в предматчевом интервью поделился эмоциями о вчерашнем матче против 🇪🇺 NAVI.",
+      "url": "https://t.me/cs3news/21752",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-13T11:04:35+03:00"
     }
   },
   "match_announcements": {

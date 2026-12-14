@@ -12662,6 +12662,41 @@
       "url": "https://www.hltv.org/news/46247/molodoy-on-fallen-without-him-i-wouldnt-be-here",
       "source": "HLTV",
       "marked_at": "2026-12-13T23:02:55+03:00"
+    },
+    "dust2us:news81000": {
+      "status": "posted",
+      "title": "Media: Fnatic set to enter administration proceedings as parent company records $60m in losses",
+      "url": "https://www.dust2.us/news/81000/media-fnatic-set-to-enter-administration-proceedings-as-parent-company-records-60m-in-losses",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-14T11:01:52+03:00"
+    },
+    "dust2us:news81002": {
+      "status": "posted",
+      "title": "BLAST and PGL announce complementary calendars with no clashes in 2029, 2030",
+      "url": "https://www.dust2.us/news/81002/blast-and-pgl-announce-complementary-calendars-with-no-clashes-in-2029-2030",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-14T11:03:08+03:00"
+    },
+    "dust2us:news80997": {
+      "status": "skipped",
+      "title": "\"We are already in contact with our organization's legal team\" - 4TAYLOR responds to NSTLGA, CROSSFIRE bans",
+      "url": "https://www.dust2.us/news/80997/we-are-already-in-contact-with-our-organizations-legal-team-4taylor-responds-to-nstlga-crossfire-bans",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-14T11:04:23+03:00"
+    },
+    "tg:cs2news:64890": {
+      "status": "skipped",
+      "title": "🔽 0.94 от YEKINDAR — победный мейджор в Сингапуре стал ХУДШИМ в его карьере!",
+      "url": "https://t.me/raiznews/64890",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-14T11:04:23+03:00"
+    },
+    "tg:cs3news:21919": {
+      "status": "skipped",
+      "title": "❗️ 🇷🇺 The One по итогам мейджора ещё лучше закрепились на ТИР-1 сцене, и теперь благодаря этому сможет регулярно и стабильно получать инвайт",
+      "url": "https://t.me/cs3news/21919",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-14T11:04:23+03:00"
     }
   },
   "match_announcements": {

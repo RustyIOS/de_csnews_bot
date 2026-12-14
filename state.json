@@ -12704,6 +12704,41 @@
       "url": "https://t.me/raiznews/64901",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-14T14:01:13+03:00"
+    },
+    "tg:cs3news:21925": {
+      "status": "posted",
+      "title": "🇪🇺 ПОТЕНЦИАЛЬНЫЙ СОСТАВ NAVI НА 2027 ГОД:",
+      "url": "https://t.me/cs3news/21925",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-14T17:11:31+03:00"
+    },
+    "tg:acenewscs:18234": {
+      "status": "posted",
+      "title": "‼️FNATIC СМЕНИЛА ВЛАДЕЛЬЦЕВ",
+      "url": "https://t.me/acenewscs/18234",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-14T17:12:47+03:00"
+    },
+    "hltv:hltvnews46253": {
+      "status": "skipped",
+      "title": "fnatic comes under new ownership",
+      "url": "https://www.hltv.org/news/46253/fnatic-comes-under-new-ownership",
+      "source": "HLTV",
+      "marked_at": "2026-12-14T17:12:47+03:00"
+    },
+    "tg:cs3news:21924": {
+      "status": "skipped",
+      "title": "😱 🇩🇰 ASTRALIS почти ВЫКУПИЛИ 🇪🇺 FNATIC — официально",
+      "url": "https://t.me/cs3news/21924",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-14T17:12:47+03:00"
+    },
+    "tg:cs3news:21923": {
+      "status": "skipped",
+      "title": "🇷🇺 kyousuke — новый игрок 🇹🇷 Aurora? Именно такой трансфер советует провернуть 🇨🇿 Striker.",
+      "url": "https://t.me/cs3news/21923",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-14T17:12:47+03:00"
     }
   },
   "match_announcements": {

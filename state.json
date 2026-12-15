@@ -12949,6 +12949,34 @@
       "url": "https://t.me/csgo/10043",
       "source": "Telegram / csgo",
       "marked_at": "2026-12-15T14:01:36+03:00"
+    },
+    "hltv:hltvnews46260": {
+      "status": "posted",
+      "title": "1win and BASED Esports to run six $100,000 Private Club events in 2027",
+      "url": "https://www.hltv.org/news/46260/1win-and-based-esports-to-run-six-100000-private-club-events-in-2027",
+      "source": "HLTV",
+      "marked_at": "2026-12-15T17:02:03+03:00"
+    },
+    "tg:cs2news:64946": {
+      "status": "posted",
+      "title": "☝️ «У Spirit были шансы выиграть этот мажор», — 🇷🇺 OverDrive оценил выступление 🇷🇺 Spirit и отметил проблемные места состава.",
+      "url": "https://t.me/raiznews/64946",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-15T17:03:18+03:00"
+    },
+    "tg:cs2news:64948": {
+      "status": "skipped",
+      "title": "🇨🇳 На шанхайском мейджоре ты уничтожаешь 🇪🇺 NAVI, а через 2 года можешь оказаться в этой организации.",
+      "url": "https://t.me/raiznews/64948",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-15T17:03:19+03:00"
+    },
+    "hltv:hltvnews46257": {
+      "status": "skipped",
+      "title": "New player comparison page goes live",
+      "url": "https://www.hltv.org/news/46257/new-player-comparison-page-goes-live",
+      "source": "HLTV",
+      "marked_at": "2026-12-15T17:03:19+03:00"
     }
   },
   "match_announcements": {

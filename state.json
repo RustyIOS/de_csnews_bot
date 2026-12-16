@@ -13159,6 +13159,41 @@
       "url": "https://t.me/cs3news/21975",
       "source": "Telegram / cs3news",
       "marked_at": "2026-12-16T20:01:23+03:00"
+    },
+    "tg:cs2news:64982": {
+      "status": "posted",
+      "title": "❌ f0rest словил VAC в CS2!",
+      "url": "https://t.me/raiznews/64982",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-16T20:11:06+03:00"
+    },
+    "tg:cs2news:64974": {
+      "status": "posted",
+      "title": "🇩🇰 TeSeS слег в больничку после операции по удалению грыжи.",
+      "url": "https://t.me/raiznews/64974",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-16T20:12:22+03:00"
+    },
+    "tg:cs2news:64985": {
+      "status": "posted",
+      "title": "🇪🇺 G2: +Twistzz — о таком слухе поведал Thorin",
+      "url": "https://t.me/raiznews/64985",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-16T20:13:37+03:00"
+    },
+    "tg:csgo:10051": {
+      "status": "skipped",
+      "title": "😁 КОРОТКО ПРО VACnet — легенда кс получил временный бан, ПРОСТО так.",
+      "url": "https://t.me/csgo/10051",
+      "source": "Telegram / csgo",
+      "marked_at": "2026-12-16T20:13:37+03:00"
+    },
+    "tg:cs3news:21968": {
+      "status": "skipped",
+      "title": "🇷🇺 magixx верит, что 🇷🇺 kyousuke ещё вернётся и будет сильнее, чем был до этого:",
+      "url": "https://t.me/cs3news/21968",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-16T20:13:37+03:00"
     }
   },
   "match_announcements": {

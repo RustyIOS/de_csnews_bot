@@ -13431,40 +13431,6 @@
     }
   },
   "live_events": {
-    "bo3:134466": {
-      "seen": [
-        "match:start",
-        "match:finished"
-      ],
-      "updated": "2026-12-11T14:40:51+03:00",
-      "match_status": "finished",
-      "score_hold_since": "2026-12-11T14:31:04+03:00"
-    },
-    "bo3:134465": {
-      "seen": [
-        "match:start",
-        "match:finished"
-      ],
-      "updated": "2026-12-11T19:31:17+03:00",
-      "match_status": "finished",
-      "score_hold_since": "2026-12-11T19:21:01+03:00"
-    },
-    "bo3:134470": {
-      "seen": [
-        "match:start",
-        "match:finished"
-      ],
-      "updated": "2026-12-12T14:01:27+03:00",
-      "match_status": "finished"
-    },
-    "bo3:134469": {
-      "seen": [
-        "match:start",
-        "match:finished"
-      ],
-      "updated": "2026-12-12T17:20:58+03:00",
-      "match_status": "finished"
-    },
     "bo3:134471": {
       "seen": [
         "match:start",
@@ -13479,6 +13445,20 @@
         "match:finished"
       ],
       "updated": "2026-12-13T18:01:12+03:00",
+      "match_status": "finished"
+    },
+    "bo3:136335": {
+      "seen": [
+        "match:finished"
+      ],
+      "updated": "2026-12-16T10:20:51+03:00",
+      "match_status": "finished"
+    },
+    "bo3:136334": {
+      "seen": [
+        "match:finished"
+      ],
+      "updated": "2026-12-16T10:22:07+03:00",
       "match_status": "finished"
     }
   },

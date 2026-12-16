@@ -13145,6 +13145,20 @@
       "url": "https://t.me/raiznews/64975",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-16T17:02:34+03:00"
+    },
+    "tg:acenewscs:18276": {
+      "status": "skipped",
+      "title": "🫡 ИТОГИ PICK'EM ЗА 🇷🇴 PGL MAJOR SINGAPORE 2026",
+      "url": "https://t.me/acenewscs/18276",
+      "source": "Telegram / acenewscs",
+      "marked_at": "2026-12-16T20:01:23+03:00"
+    },
+    "tg:cs3news:21975": {
+      "status": "skipped",
+      "title": "😱 🇸🇪 F0REST БЫЛ ЗАБАНЕН СИСТЕМОЙ VAC.",
+      "url": "https://t.me/cs3news/21975",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-16T20:01:23+03:00"
     }
   },
   "match_announcements": {

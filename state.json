@@ -13768,6 +13768,13 @@
       "updated": "2026-12-17T13:20:46+03:00",
       "match_status": "finished",
       "score_hold_since": "2026-12-17T13:10:52+03:00"
+    },
+    "bo3:136343": {
+      "seen": [
+        "match:start"
+      ],
+      "updated": "2026-12-17T13:31:15+03:00",
+      "match_status": "current"
     }
   },
   "tournament_announcements": {

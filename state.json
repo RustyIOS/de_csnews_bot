@@ -13558,6 +13558,48 @@
       "url": "https://t.me/raiznews/65055",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-18T20:04:00+03:00"
+    },
+    "dust2us:news81171": {
+      "status": "skipped",
+      "title": "Media: Legacy complete HUASOPEEK signing",
+      "url": "https://www.dust2.us/news/81171/media-legacy-complete-huasopeek-signing",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-18T23:01:28+03:00"
+    },
+    "dust2us:news81178": {
+      "status": "posted",
+      "title": "Breaking: 4TAYLOR banned for cheating",
+      "url": "https://www.dust2.us/news/81178/breaking-4taylor-banned-for-cheating",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-18T23:02:34+03:00"
+    },
+    "tg:cs2news:65059": {
+      "status": "posted",
+      "title": "🇸🇪 Lekr0 объявил о завершении карьеры игрока и переходе на позицию тренера.",
+      "url": "https://t.me/raiznews/65059",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-18T23:03:50+03:00"
+    },
+    "tg:cs2news:65064": {
+      "status": "posted",
+      "title": "🎙 На мейджорах нужно больше выходных — считает комментатор Scrawny.",
+      "url": "https://t.me/raiznews/65064",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-18T23:05:05+03:00"
+    },
+    "tg:cs3news:22039": {
+      "status": "skipped",
+      "title": "❗️🇬🇧 FACEIT посадили бывшего ТОП-1 игрока Северной Америки на 5 лет играть в стрелялки на телефоне.",
+      "url": "https://t.me/cs3news/22039",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-18T23:05:05+03:00"
+    },
+    "tg:cs2news:65060": {
+      "status": "skipped",
+      "title": "💔 Relog проведут благотворительный шоуматч в поддержку пострадавших от взрывов в Сербии",
+      "url": "https://t.me/raiznews/65060",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-18T23:05:05+03:00"
     }
   },
   "match_announcements": {

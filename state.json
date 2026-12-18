@@ -13895,6 +13895,20 @@
       ],
       "updated": "2026-12-17T17:05:02+03:00",
       "match_status": "finished"
+    },
+    "bo3:136345": {
+      "seen": [
+        "match:finished"
+      ],
+      "updated": "2026-12-18T10:01:33+03:00",
+      "match_status": "finished"
+    },
+    "bo3:136344": {
+      "seen": [
+        "match:finished"
+      ],
+      "updated": "2026-12-18T10:02:52+03:00",
+      "match_status": "finished"
     }
   },
   "tournament_announcements": {

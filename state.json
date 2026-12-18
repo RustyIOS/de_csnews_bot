@@ -13495,6 +13495,41 @@
       "url": "https://t.me/raiznews/65039",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-18T14:02:48+03:00"
+    },
+    "tg:cs3news:22032": {
+      "status": "skipped",
+      "title": "😮 КЭФ 576 ЗАШЁЛ НА 🇷🇴 PGL SINGAPORE MAJOR!",
+      "url": "https://t.me/cs3news/22032",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-18T17:01:16+03:00"
+    },
+    "hltv:hltvnews46277": {
+      "status": "posted",
+      "title": "Sources: Legacy set to unveil HUASOPEEK",
+      "url": "https://www.hltv.org/news/46277/sources-legacy-set-to-unveil-huasopeek",
+      "source": "HLTV",
+      "marked_at": "2026-12-18T17:02:23+03:00"
+    },
+    "hltv:hltvnews46276": {
+      "status": "posted",
+      "title": "OG CS' legal entity files for bankruptcy",
+      "url": "https://www.hltv.org/news/46276/og-cs-legal-entity-files-for-bankruptcy",
+      "source": "HLTV",
+      "marked_at": "2026-12-18T17:03:38+03:00"
+    },
+    "tg:cs2news:65052": {
+      "status": "skipped",
+      "title": "🇧🇷 Legacy заберут 🇨🇱 HUASOPEEK из 🇺🇾 9z — Dust2BR",
+      "url": "https://t.me/raiznews/65052",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-18T17:03:38+03:00"
+    },
+    "tg:cs2news:65051": {
+      "status": "skipped",
+      "title": "🇰🇿 molodoy вполне может потеснить 🇷🇺 sh1ro в 🇷🇺 Spirit — мнение 🇬🇧 Thorin.",
+      "url": "https://t.me/raiznews/65051",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-18T17:03:38+03:00"
     }
   },
   "match_announcements": {

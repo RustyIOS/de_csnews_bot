@@ -13913,6 +13913,13 @@
       ],
       "updated": "2026-12-18T10:02:52+03:00",
       "match_status": "finished"
+    },
+    "bo3:136346": {
+      "seen": [
+        "match:start"
+      ],
+      "updated": "2026-12-18T10:20:48+03:00",
+      "match_status": "current"
     }
   },
   "tournament_announcements": {

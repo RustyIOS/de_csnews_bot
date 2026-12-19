@@ -14114,22 +14114,6 @@
     }
   },
   "live_events": {
-    "bo3:136336": {
-      "seen": [
-        "match:start",
-        "match:finished"
-      ],
-      "updated": "2026-12-16T11:31:09+03:00",
-      "match_status": "finished"
-    },
-    "bo3:136337": {
-      "seen": [
-        "match:start",
-        "match:finished"
-      ],
-      "updated": "2026-12-16T14:10:48+03:00",
-      "match_status": "finished"
-    },
     "bo3:136338": {
       "seen": [
         "match:start",
@@ -14248,10 +14232,11 @@
     },
     "bo3:136352": {
       "seen": [
-        "match:start"
+        "match:start",
+        "match:finished"
       ],
-      "updated": "2026-12-19T11:10:56+03:00",
-      "match_status": "current"
+      "updated": "2026-12-19T14:31:09+03:00",
+      "match_status": "finished"
     }
   },
   "tournament_announcements": {

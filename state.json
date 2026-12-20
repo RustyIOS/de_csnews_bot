@@ -13852,6 +13852,55 @@
       "url": "https://t.me/raiznews/65111",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-20T11:04:15+03:00"
+    },
+    "hltv:hltvnews46288": {
+      "status": "posted",
+      "title": "Media: dav1deuS to return to 9z",
+      "url": "https://www.hltv.org/news/46288/media-dav1deus-to-return-to-9z",
+      "source": "HLTV",
+      "marked_at": "2026-12-20T20:01:53+03:00"
+    },
+    "hltv:hltvnews46289": {
+      "status": "posted",
+      "title": "Sashi announce Anlelele sale",
+      "url": "https://www.hltv.org/news/46289/sashi-announce-anlelele-sale",
+      "source": "HLTV",
+      "marked_at": "2026-12-20T20:03:08+03:00"
+    },
+    "tg:cs3news:22079": {
+      "status": "posted",
+      "title": "🇷🇺 PARIVISION +xeedo, 🇹🇷 Aurora +kashl1d, 🇧🇾 Nemiga +qw1nk1 — В С Ё! ",
+      "url": "https://t.me/cs3news/22079",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-20T20:04:24+03:00"
+    },
+    "hltv:hltvnews46290": {
+      "status": "skipped",
+      "title": "BC.Game dominate TYLOO to win ZOWIE eXTREMESLAND Asia Open",
+      "url": "https://www.hltv.org/news/46290/bcgame-dominate-tyloo-to-win-zowie-extremesland-asia-open",
+      "source": "HLTV",
+      "marked_at": "2026-12-20T20:04:24+03:00"
+    },
+    "tg:cs2news:65147": {
+      "status": "skipped",
+      "title": "⚡️ dav1deuS возвращается в 9z — Dust2br",
+      "url": "https://t.me/raiznews/65147",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-20T20:04:24+03:00"
+    },
+    "tg:cs2news:65145": {
+      "status": "skipped",
+      "title": "🏅 Итоги года в мире киберспортивных девайсов: Razer наступают на пятки конкурентам.",
+      "url": "https://t.me/raiznews/65145",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-20T20:04:24+03:00"
+    },
+    "tg:cs2news:65134": {
+      "status": "skipped",
+      "title": "🏆 s1mple впервые за пять лет завершает календарный год победным турниром.",
+      "url": "https://t.me/raiznews/65134",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-20T20:04:24+03:00"
     }
   },
   "match_announcements": {

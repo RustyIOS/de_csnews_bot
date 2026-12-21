@@ -14083,6 +14083,34 @@
       "url": "https://t.me/raiznews/65169",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-21T20:11:19+03:00"
+    },
+    "hltv:hltvnews46293": {
+      "status": "posted",
+      "title": "Burmylov headlines new FaZe academy roster",
+      "url": "https://www.hltv.org/news/46293/burmylov-headlines-new-faze-academy-roster",
+      "source": "HLTV",
+      "marked_at": "2026-12-21T22:58:25+03:00"
+    },
+    "tg:cs2news:65167": {
+      "status": "posted",
+      "title": "😁 «Люди, блять, не вчитываются...» — Thorin пояснил за свой давний тейк о том, что FalleN является переоценённым игроком",
+      "url": "https://t.me/raiznews/65167",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-21T22:59:42+03:00"
+    },
+    "tg:cs3news:22126": {
+      "status": "skipped",
+      "title": "👀 Подводим итоги уходящего года для команд из ТОП-10 — 🇪🇺 G2 заканчивают год на 6-м месте рейтинга Valve.",
+      "url": "https://t.me/cs3news/22126",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-21T22:59:42+03:00"
+    },
+    "tg:cs3news:22124": {
+      "status": "skipped",
+      "title": "🇩🇰 Предпоследнее обновление рейтинга HLTV в 2026 году!",
+      "url": "https://t.me/cs3news/22124",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-21T22:59:42+03:00"
     }
   },
   "match_announcements": {

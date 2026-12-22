@@ -14209,6 +14209,41 @@
       "url": "https://t.me/cs3news/22137",
       "source": "Telegram / cs3news",
       "marked_at": "2026-12-22T17:12:09+03:00"
+    },
+    "hltv:hltvnews46299": {
+      "status": "posted",
+      "title": "Media: 9z to complete roster with ivz",
+      "url": "https://www.hltv.org/news/46299/media-9z-to-complete-roster-with-ivz",
+      "source": "HLTV",
+      "marked_at": "2026-12-22T20:01:31+03:00"
+    },
+    "hltv:hltvnews46298": {
+      "status": "skipped",
+      "title": "Staehr departs Astralis",
+      "url": "https://www.hltv.org/news/46298/staehr-departs-astralis",
+      "source": "HLTV",
+      "marked_at": "2026-12-22T20:01:34+03:00"
+    },
+    "tg:cs3news:22144": {
+      "status": "skipped",
+      "title": "💀 Valve перепутали местами имя и фамилию molodoy на игровом кубке...",
+      "url": "https://t.me/cs3news/22144",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-22T20:01:34+03:00"
+    },
+    "tg:cs3news:22141": {
+      "status": "skipped",
+      "title": "⚡️ 🇩🇰 Astralis впервые за всё время остались без датчан в основном составе.",
+      "url": "https://t.me/cs3news/22141",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-22T20:01:34+03:00"
+    },
+    "tg:cs2news:65190": {
+      "status": "skipped",
+      "title": "🙇‍♂️ Год не может закончиться без народной премии «RAIZ NEWS AWARDS»!",
+      "url": "https://t.me/raiznews/65190",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-22T20:01:34+03:00"
     }
   },
   "match_announcements": {

@@ -14167,6 +14167,27 @@
       "url": "https://t.me/cs3news/22128",
       "source": "Telegram / cs3news",
       "marked_at": "2026-12-22T11:03:57+03:00"
+    },
+    "hltv:hltvnews46297": {
+      "status": "posted",
+      "title": "gAuLeS announces g3x return to Counter-Strike",
+      "url": "https://www.hltv.org/news/46297/gaules-announces-g3x-return-to-counter-strike",
+      "source": "HLTV",
+      "marked_at": "2026-12-22T14:01:26+03:00"
+    },
+    "hltv:hltvnews46296": {
+      "status": "posted",
+      "title": "9z part ways with HUASOPEEK, history",
+      "url": "https://www.hltv.org/news/46296/9z-part-ways-with-huasopeek-history",
+      "source": "HLTV",
+      "marked_at": "2026-12-22T14:02:42+03:00"
+    },
+    "tg:cs3news:22132": {
+      "status": "skipped",
+      "title": "🤔 Достоин ли 🇺🇦 B1ad3 в этом году забрать награду «Тренер года» или есть более достойные кандидаты?",
+      "url": "https://t.me/cs3news/22132",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-22T14:02:42+03:00"
     }
   },
   "match_announcements": {

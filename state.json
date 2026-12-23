@@ -14314,6 +14314,55 @@
       "url": "https://www.hltv.org/news/46303/0samas-departs-jijiehao",
       "source": "HLTV",
       "marked_at": "2026-12-23T17:01:49+03:00"
+    },
+    "dust2us:news81307": {
+      "status": "skipped",
+      "title": "Media: paiN to sign n1ssim to replace unknown player",
+      "url": "https://www.dust2.us/news/81307/media-pain-to-sign-n1ssim-to-replace-unknown-player",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-23T23:01:14+03:00"
+    },
+    "hltv:hltvnews46305": {
+      "status": "posted",
+      "title": "StarLadder announce StarSeries 21 in China",
+      "url": "https://www.hltv.org/news/46305/starladder-announce-starseries-21-in-china",
+      "source": "HLTV",
+      "marked_at": "2026-12-23T23:01:19+03:00"
+    },
+    "hltv:hltvnews46300": {
+      "status": "posted",
+      "title": "Top 20 Players of 2026: dem0n (20)",
+      "url": "https://www.hltv.org/news/46300/top-20-players-of-2026-dem0n-20",
+      "source": "HLTV",
+      "marked_at": "2026-12-23T23:02:34+03:00"
+    },
+    "tg:cs3news:22171": {
+      "status": "skipped",
+      "title": "👀 Идём дальше подводить итоги года для команд из ТОП-10 — 🇹🇷 Aurora заканчивают сезон на 9-м месте рейтинга Valve.",
+      "url": "https://t.me/cs3news/22171",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-23T23:02:34+03:00"
+    },
+    "tg:cs2news:65224": {
+      "status": "skipped",
+      "title": "✴️ Сколько команды по CS приносят просмотров своим организациям?",
+      "url": "https://t.me/raiznews/65224",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-23T23:02:34+03:00"
+    },
+    "tg:cs2news:65215": {
+      "status": "skipped",
+      "title": "🇪🇺 B1ad3 должен стать тренером года — мнение OverDrive",
+      "url": "https://t.me/raiznews/65215",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-23T23:02:34+03:00"
+    },
+    "tg:cs2news:65226": {
+      "status": "skipped",
+      "title": "🇩🇰 kyousuke = «брейндэд» — такой вердикт по игре сделал Thorin:",
+      "url": "https://t.me/raiznews/65226",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-23T23:02:34+03:00"
     }
   },
   "match_announcements": {

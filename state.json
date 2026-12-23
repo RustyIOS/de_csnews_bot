@@ -14258,6 +14258,41 @@
       "url": "https://t.me/raiznews/65199",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-22T23:01:42+03:00"
+    },
+    "dust2us:news81282": {
+      "status": "skipped",
+      "title": "Media: ShindeN AWPer ivz set to round out 9z's new roster",
+      "url": "https://www.dust2.us/news/81282/media-shinden-awper-ivz-set-to-round-out-9zs-new-roster",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-23T11:01:13+03:00"
+    },
+    "hltv:hltvnews46301": {
+      "status": "posted",
+      "title": "Media: n1ssim set for paiN return",
+      "url": "https://www.hltv.org/news/46301/media-n1ssim-set-for-pain-return",
+      "source": "HLTV",
+      "marked_at": "2026-12-23T11:01:18+03:00"
+    },
+    "tg:cs3news:22149": {
+      "status": "posted",
+      "title": "🇧🇷 TACO и 🇧🇷 Gaules возвращаются покорять бразильскую про-сцену — за тег, последние матчи которого были целых десять лет назад!",
+      "url": "https://t.me/cs3news/22149",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-23T11:02:33+03:00"
+    },
+    "tg:cs2news:65208": {
+      "status": "skipped",
+      "title": "🎄 Новый Год — время, в которое разработчики любимых игр могут радовать фанбазу ламповыми апдейтами, но кому-то любви достаётся больше...",
+      "url": "https://t.me/raiznews/65208",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-23T11:02:33+03:00"
+    },
+    "tg:csgo:10084": {
+      "status": "skipped",
+      "title": "РАЗРАБЫ СТАРАЮТСЯ? — в этом году вышло 8 БОЛЬШИХ обнов 👍",
+      "url": "https://t.me/csgo/10084",
+      "source": "Telegram / csgo",
+      "marked_at": "2026-12-23T11:02:33+03:00"
     }
   },
   "match_announcements": {

@@ -14391,6 +14391,27 @@
       "url": "https://t.me/raiznews/65229",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-24T11:03:33+03:00"
+    },
+    "hltv:hltvnews46307": {
+      "status": "skipped",
+      "title": "TYLOO bench Jee",
+      "url": "https://www.hltv.org/news/46307/tyloo-bench-jee",
+      "source": "HLTV",
+      "marked_at": "2026-12-24T17:01:12+03:00"
+    },
+    "tg:cs2news:65238": {
+      "status": "posted",
+      "title": "😔 «Я думал, что приеду на Shanghai Major и смогу купить себе квартиру. Но даже близко не получилось!» — 🇪🇺 FL4MUS о ситуации со стикерами.",
+      "url": "https://t.me/raiznews/65238",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-24T17:01:33+03:00"
+    },
+    "tg:cs2news:65237": {
+      "status": "posted",
+      "title": "🇪🇺 Рано еще хоронить FaZe!",
+      "url": "https://t.me/raiznews/65237",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-24T17:02:49+03:00"
     }
   },
   "match_announcements": {

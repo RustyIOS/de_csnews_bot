@@ -14412,6 +14412,48 @@
       "url": "https://t.me/raiznews/65237",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-24T17:02:49+03:00"
+    },
+    "tg:cs2news:65241": {
+      "status": "skipped",
+      "title": "🇧🇷 Legacy анонсировали подписание HUASOPEEK!",
+      "url": "https://t.me/raiznews/65241",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-24T20:01:18+03:00"
+    },
+    "tg:cs3news:22184": {
+      "status": "skipped",
+      "title": "❗️ 🇨🇱 HUASOPEEK присоединился к 🇧🇷 Legacy",
+      "url": "https://t.me/cs3news/22184",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-24T20:01:18+03:00"
+    },
+    "hltv:hltvnews46309": {
+      "status": "posted",
+      "title": "Official: HUASOPEEK joins Legacy",
+      "url": "https://www.hltv.org/news/46309/official-huasopeek-joins-legacy",
+      "source": "HLTV",
+      "marked_at": "2026-12-24T20:01:23+03:00"
+    },
+    "hltv:hltvnews46306": {
+      "status": "skipped",
+      "title": "Top 20 players of 2026: YEKINDAR (19)",
+      "url": "https://www.hltv.org/news/46306/top-20-players-of-2026-yekindar-19",
+      "source": "HLTV",
+      "marked_at": "2026-12-24T20:01:23+03:00"
+    },
+    "tg:csgo:10091": {
+      "status": "skipped",
+      "title": "🤑 МЫ ВЗЛЕТАЕМ — рынок CS пошел на взлет и апнул 6 лярдов.",
+      "url": "https://t.me/csgo/10091",
+      "source": "Telegram / csgo",
+      "marked_at": "2026-12-24T20:01:23+03:00"
+    },
+    "tg:cs3news:22187": {
+      "status": "skipped",
+      "title": "❗️ tired73 — смелый предикт от Марекса!",
+      "url": "https://t.me/cs3news/22187",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-24T20:01:23+03:00"
     }
   },
   "match_announcements": {

@@ -14454,6 +14454,34 @@
       "url": "https://t.me/cs3news/22187",
       "source": "Telegram / cs3news",
       "marked_at": "2026-12-24T20:01:23+03:00"
+    },
+    "tg:cs2news:65248": {
+      "status": "posted",
+      "title": "📌 s1mple не хотел бы в будущем стать тренером — рассказал Саша в интервью блогеру botirshoT",
+      "url": "https://t.me/raiznews/65248",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-24T23:01:36+03:00"
+    },
+    "tg:cs2news:65249": {
+      "status": "skipped",
+      "title": "❗️ buster временно уходит из стриминга — Слава запустил трансляцию и заплакал, рассказывая о своём состоянии",
+      "url": "https://t.me/raiznews/65249",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-24T23:01:37+03:00"
+    },
+    "tg:cs3news:22191": {
+      "status": "skipped",
+      "title": "❗️ 👨 Buster объявил о приостановлении своей стримерской карьеры на неопределенный срок.",
+      "url": "https://t.me/cs3news/22191",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-24T23:01:37+03:00"
+    },
+    "tg:csgo:10093": {
+      "status": "skipped",
+      "title": "😮 ХАХАХАХАХАХА — теперь все ВАШИ голосовые с FACEIT хранятся на одном сайте.",
+      "url": "https://t.me/csgo/10093",
+      "source": "Telegram / csgo",
+      "marked_at": "2026-12-24T23:01:37+03:00"
     }
   },
   "match_announcements": {

@@ -14363,6 +14363,34 @@
       "url": "https://t.me/raiznews/65226",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-23T23:02:34+03:00"
+    },
+    "tg:cs2news:65231": {
+      "status": "posted",
+      "title": "📈 Капитализация скинов CS2 выросла до 6 миллиардов долларов.",
+      "url": "https://t.me/raiznews/65231",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-24T11:02:17+03:00"
+    },
+    "tg:cs2news:65230": {
+      "status": "posted",
+      "title": "⚡ Jee официально был посажен на скамейку запасных в 🇨🇳 TYLOO",
+      "url": "https://t.me/raiznews/65230",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-24T11:03:33+03:00"
+    },
+    "dust2us:news81311": {
+      "status": "skipped",
+      "title": "Valve repeats spelling mistake from a decade prior on FURIA's in-game Major trophy",
+      "url": "https://www.dust2.us/news/81311/valve-repeats-spelling-mistake-from-a-decade-prior-on-furias-in-game-major-trophy",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-24T11:03:33+03:00"
+    },
+    "tg:cs2news:65229": {
+      "status": "skipped",
+      "title": "🥹 Красивое — пользователь Reddit визуализировал первые 20 секунд каждого раунда на 🇸🇬 PGL Singapore Major ",
+      "url": "https://t.me/raiznews/65229",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-24T11:03:33+03:00"
     }
   },
   "match_announcements": {

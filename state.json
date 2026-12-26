@@ -14615,6 +14615,13 @@
       "url": "https://t.me/csgo/10100",
       "source": "Telegram / csgo",
       "marked_at": "2026-12-26T14:02:01+03:00"
+    },
+    "tg:cs3news:22234": {
+      "status": "skipped",
+      "title": "💵 Вспомним о том, что мы все так любим — о деньгах",
+      "url": "https://t.me/cs3news/22234",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-26T17:01:38+03:00"
     }
   },
   "match_announcements": {

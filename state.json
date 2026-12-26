@@ -14622,6 +14622,27 @@
       "url": "https://t.me/cs3news/22234",
       "source": "Telegram / cs3news",
       "marked_at": "2026-12-26T17:01:38+03:00"
+    },
+    "hltv:hltvnews46315": {
+      "status": "posted",
+      "title": "Top 20 players of 2026: latto (17)",
+      "url": "https://www.hltv.org/news/46315/top-20-players-of-2026-latto-17",
+      "source": "HLTV",
+      "marked_at": "2026-12-26T20:11:43+03:00"
+    },
+    "tg:cs2news:65305": {
+      "status": "posted",
+      "title": "💻️ Valve интегрируют технологию NVIDIA Reflex 2.0 в CS2 — находкой поделился датамайнер Thour",
+      "url": "https://t.me/raiznews/65305",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-26T20:12:59+03:00"
+    },
+    "tg:cs3news:22238": {
+      "status": "skipped",
+      "title": "❗️ ПОЛНЫЙ ТОП ЛУЧШИХ ИГРОКОВ ПО ВЕРСИИ HLTV СЛИЛИ?!",
+      "url": "https://t.me/cs3news/22238",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-26T20:12:59+03:00"
     }
   },
   "match_announcements": {

@@ -14825,6 +14825,20 @@
       "url": "https://www.hltv.org/news/46324/pgl-unveils-teams-invited-to-pgl-lodz",
       "source": "HLTV",
       "marked_at": "2026-12-28T14:11:21+03:00"
+    },
+    "tg:cs2news:65359": {
+      "status": "posted",
+      "title": "📌 Последние дни в сети обсуждают якобы слитый список топ-20 🌏 HLTV, который пока что бьёт без ошибок.",
+      "url": "https://t.me/raiznews/65359",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-28T20:01:42+03:00"
+    },
+    "tg:cs2news:65354": {
+      "status": "skipped",
+      "title": "🏊‍♂️ Пятикратный чемпион мира по плаванию Егор Корнев рассказал о своём опыте в CS",
+      "url": "https://t.me/raiznews/65354",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-28T20:01:42+03:00"
     }
   },
   "match_announcements": {

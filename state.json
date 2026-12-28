@@ -14839,6 +14839,48 @@
       "url": "https://t.me/raiznews/65354",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-28T20:01:42+03:00"
+    },
+    "tg:cs3news:22303": {
+      "status": "posted",
+      "title": "🇷🇺 Spirit заканчивают 2026 год на четвертой строчке мирового рейтинга Valve.",
+      "url": "https://t.me/cs3news/22303",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-28T23:01:22+03:00"
+    },
+    "tg:cs3news:22302": {
+      "status": "posted",
+      "title": "🇪🇺 Vitality, 🇷🇺 Spirit, 🇪🇺 MOUZ, 🇹🇷 Aurora, 🇧🇷 Legacy & 🇩🇰 Astralis приедут на премию 🇩🇰 HLTV Awards в своих полных составах!",
+      "url": "https://t.me/cs3news/22302",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-28T23:02:38+03:00"
+    },
+    "tg:cs2news:65366": {
+      "status": "posted",
+      "title": "🇪🇺 ropz показал очередную проблему мувмента в CS2, связанную с subtick.",
+      "url": "https://t.me/raiznews/65366",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-28T23:03:53+03:00"
+    },
+    "tg:cs3news:22304": {
+      "status": "skipped",
+      "title": "😎 Сезон закончился, все отдыхают, а 🇪🇪 ropz показывает баги...",
+      "url": "https://t.me/cs3news/22304",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-28T23:03:53+03:00"
+    },
+    "tg:cs2news:65364": {
+      "status": "skipped",
+      "title": "🤝 Брат ZywOo стал его наставником в мире гейминга — Томас рассказал, как Матье дошёл до CS:",
+      "url": "https://t.me/raiznews/65364",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-28T23:03:53+03:00"
+    },
+    "tg:cs3news:22298": {
+      "status": "skipped",
+      "title": "💀 Никаких поражений. Только победа. Менталка настоящего GOAT!",
+      "url": "https://t.me/cs3news/22298",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-28T23:03:53+03:00"
     }
   },
   "match_announcements": {

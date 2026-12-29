@@ -14923,6 +14923,27 @@
       "url": "https://t.me/cs3news/22310",
       "source": "Telegram / cs3news",
       "marked_at": "2026-12-29T14:01:22+03:00"
+    },
+    "tg:cs2news:65389": {
+      "status": "posted",
+      "title": "🇨🇳 Lynn Vision останутся в CS, но уже под другим названием   Китайский бизнесмен Yu Qilin объявил о переходе организации под своё управление",
+      "url": "https://t.me/raiznews/65389",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-29T17:01:15+03:00"
+    },
+    "tg:cs2news:65387": {
+      "status": "posted",
+      "title": "🇷🇺 Aurora анонсировала состав академки по CS2. Тренировать её будет «легенда» 🇪🇺 NAVI — tonyblack (kibaken).",
+      "url": "https://t.me/raiznews/65387",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-29T17:02:31+03:00"
+    },
+    "tg:cs2news:65388": {
+      "status": "skipped",
+      "title": "🐐 «Победы на чемпионатах — одно из главных наслаждений на планете» — NiKo на праздниках решил прочитать легендарную «The Mamba Mentality» от",
+      "url": "https://t.me/raiznews/65388",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-29T17:02:31+03:00"
     }
   },
   "match_announcements": {

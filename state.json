@@ -14986,6 +14986,34 @@
       "url": "https://t.me/raiznews/65396",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-29T20:03:50+03:00"
+    },
+    "tg:cs3news:22328": {
+      "status": "posted",
+      "title": "😱 Отца SHALun забанили на FACEIT — причина «Platform Abuse»",
+      "url": "https://t.me/cs3news/22328",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-29T23:01:55+03:00"
+    },
+    "dust2us:news81411": {
+      "status": "skipped",
+      "title": "ropz points out movement inconsistency in CS2's subtick servers",
+      "url": "https://www.dust2.us/news/81411/ropz-points-out-movement-inconsistency-in-cs2s-subtick-servers",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-29T23:01:57+03:00"
+    },
+    "tg:cs3news:22327": {
+      "status": "skipped",
+      "title": "🔥 Мы подходим к финишной прямой и сейчас смотрим на команду, которая заканчивает год на первом месте во всех рейтингах — 🇧🇷 FURIA",
+      "url": "https://t.me/cs3news/22327",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-29T23:01:57+03:00"
+    },
+    "tg:cs2news:65399": {
+      "status": "skipped",
+      "title": "⚡️ В 2026-м году лишь три игрока смогли дать более одного фрага с Zeus x27 на MVP-Events",
+      "url": "https://t.me/raiznews/65399",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-29T23:01:57+03:00"
     }
   },
   "match_announcements": {

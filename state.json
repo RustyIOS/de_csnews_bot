@@ -14881,6 +14881,41 @@
       "url": "https://t.me/cs3news/22298",
       "source": "Telegram / cs3news",
       "marked_at": "2026-12-28T23:03:53+03:00"
+    },
+    "dust2us:news81392": {
+      "status": "posted",
+      "title": "SmithZz set to reunite with shox on team with ScreaM in ESEA Advanced",
+      "url": "https://www.dust2.us/news/81392/smithzz-set-to-reunite-with-shox-on-team-with-scream-in-esea-advanced",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-29T11:01:15+03:00"
+    },
+    "dust2us:news81388": {
+      "status": "posted",
+      "title": "Liquid earn invite to PGL Łódź",
+      "url": "https://www.dust2.us/news/81388/liquid-earn-invite-to-pgl-odz",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-29T11:02:31+03:00"
+    },
+    "tg:cs2news:65368": {
+      "status": "posted",
+      "title": "«Есть большой шанс, что их состав не поменяется» — OverDrive про 🇪🇺 NAVI",
+      "url": "https://t.me/raiznews/65368",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-29T11:03:46+03:00"
+    },
+    "tg:cs3news:22305": {
+      "status": "skipped",
+      "title": "🇩🇰 HLTV выкатили последнее обновление рейтинга в 2026 году!",
+      "url": "https://t.me/cs3news/22305",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-29T11:03:46+03:00"
+    },
+    "tg:cs2news:65373": {
+      "status": "skipped",
+      "title": "❓ Какие команды смогут посетить по пять тир-1 турниров до инвайтов на следующий мейджор?",
+      "url": "https://t.me/raiznews/65373",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-29T11:03:46+03:00"
     }
   },
   "match_announcements": {

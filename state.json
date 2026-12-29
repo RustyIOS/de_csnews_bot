@@ -14944,6 +14944,48 @@
       "url": "https://t.me/raiznews/65388",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-29T17:02:31+03:00"
+    },
+    "hltv:hltvnews46327": {
+      "status": "posted",
+      "title": "Dawy departs Inner Circle",
+      "url": "https://www.hltv.org/news/46327/dawy-departs-inner-circle",
+      "source": "HLTV",
+      "marked_at": "2026-12-29T20:01:19+03:00"
+    },
+    "hltv:hltvnews46328": {
+      "status": "posted",
+      "title": "Top 20 players of 2026: HeavyGod (14)",
+      "url": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
+      "source": "HLTV",
+      "marked_at": "2026-12-29T20:02:34+03:00"
+    },
+    "tg:cs3news:22321": {
+      "status": "posted",
+      "title": "✅ 🇷🇴 PGL официально вступают в 2027 год без долгов.",
+      "url": "https://t.me/cs3news/22321",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-29T20:03:50+03:00"
+    },
+    "tg:cs2news:65397": {
+      "status": "skipped",
+      "title": "🥇 karrigan в Falcons — трансфер года, по мнению chopper.",
+      "url": "https://t.me/raiznews/65397",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-29T20:03:50+03:00"
+    },
+    "tg:cs3news:22320": {
+      "status": "skipped",
+      "title": "⚡️ 🇩🇰 Astralis подпишут сильнейшего молодого таланта на сцене, — сообщают Dust2 dk  ➡️В последних списках лучших молодых игроков от HLTV, Da",
+      "url": "https://t.me/cs3news/22320",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-29T20:03:50+03:00"
+    },
+    "tg:cs2news:65396": {
+      "status": "skipped",
+      "title": "✴️ Никита HeavyGod впервые входит в ТОП-20 HLTV!",
+      "url": "https://t.me/raiznews/65396",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-29T20:03:50+03:00"
     }
   },
   "match_announcements": {

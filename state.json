@@ -15112,6 +15112,48 @@
       "url": "https://t.me/cs3news/22347",
       "source": "Telegram / cs3news",
       "marked_at": "2026-12-30T20:03:09+03:00"
+    },
+    "hltv:hltvnews46333": {
+      "status": "posted",
+      "title": "B8 bench alex666",
+      "url": "https://www.hltv.org/news/46333/b8-bench-alex666",
+      "source": "HLTV",
+      "marked_at": "2026-12-30T23:02:22+03:00"
+    },
+    "hltv:hltvnews46331": {
+      "status": "posted",
+      "title": "n1ssim returns to paiN as IGL as biguzera takes up AWP",
+      "url": "https://www.hltv.org/news/46331/n1ssim-returns-to-pain-as-igl-as-biguzera-takes-up-awp",
+      "source": "HLTV",
+      "marked_at": "2026-12-30T23:03:37+03:00"
+    },
+    "tg:cs2news:65427": {
+      "status": "posted",
+      "title": "🇪🇺 insani подписал контракт с NAVI. Анонса нет, потому что пока не договорились по Twistzz — OverDrive",
+      "url": "https://t.me/raiznews/65427",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-30T23:04:53+03:00"
+    },
+    "tg:cs3news:22351": {
+      "status": "skipped",
+      "title": "NAVI все еще не договорились о переходе Twistzz, Aleksib может остаться в организации, — OverDrive",
+      "url": "https://t.me/cs3news/22351",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-30T23:04:53+03:00"
+    },
+    "tg:cs3news:22350": {
+      "status": "skipped",
+      "title": "❗️🇪🇺 ЗАМЕНЫ В VITALITY: ПАБЛО ЭСКОБАР ПОКИДАЕТ ФРАНЦУЗСКУЮ ОРГАНИЗАЦИЮ.",
+      "url": "https://t.me/cs3news/22350",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-30T23:04:53+03:00"
+    },
+    "hltv:hltvnews46332": {
+      "status": "skipped",
+      "title": "Top 20 players of 2026: makazze (13)",
+      "url": "https://www.hltv.org/news/46332/top-20-players-of-2026-makazze-13",
+      "source": "HLTV",
+      "marked_at": "2026-12-30T23:04:53+03:00"
     }
   },
   "match_announcements": {

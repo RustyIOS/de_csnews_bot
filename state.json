@@ -15189,6 +15189,48 @@
       "url": "https://t.me/raiznews/65428",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-31T11:05:24+03:00"
+    },
+    "hltv:hltvnews46334": {
+      "status": "posted",
+      "title": "TYLOO confirm z4KR signing",
+      "url": "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
+      "source": "HLTV",
+      "marked_at": "2026-12-31T17:02:53+03:00"
+    },
+    "hltv:hltvnews46336": {
+      "status": "posted",
+      "title": "Lynn Vision cease operations",
+      "url": "https://www.hltv.org/news/46336/lynn-vision-cease-operations",
+      "source": "HLTV",
+      "marked_at": "2026-12-31T17:04:09+03:00"
+    },
+    "hltv:hltvnews46335": {
+      "status": "posted",
+      "title": "dexter announces retirement",
+      "url": "https://www.hltv.org/news/46335/dexter-announces-retirement",
+      "source": "HLTV",
+      "marked_at": "2026-12-31T17:05:24+03:00"
+    },
+    "tg:cs2news:65436": {
+      "status": "skipped",
+      "title": "🙂 «С 151-го места забрались на 8-е. Объективно говоря, это крутой результат» — 🇷🇺 nafany подвёл итоги года и поблагодарил всех, кто был прич",
+      "url": "https://t.me/raiznews/65436",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-31T17:05:24+03:00"
+    },
+    "tg:cs3news:22360": {
+      "status": "skipped",
+      "title": "🎆 «Бриллиантовая рука», «Ирония судьбы, или С лёгким паром!», «Один дома» — это конечно отличный выбор, что посмотреть на Новый Год, но на н",
+      "url": "https://t.me/cs3news/22360",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-31T17:05:24+03:00"
+    },
+    "tg:cs2news:65439": {
+      "status": "skipped",
+      "title": "«Спасибо вам в последний раз. Батя возвращается домой с молоком» — 🇦🇺 dexter объявил о завершении карьеры",
+      "url": "https://t.me/raiznews/65439",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-31T17:05:24+03:00"
     }
   },
   "match_announcements": {

@@ -15154,6 +15154,41 @@
       "url": "https://www.hltv.org/news/46332/top-20-players-of-2026-makazze-13",
       "source": "HLTV",
       "marked_at": "2026-12-30T23:04:53+03:00"
+    },
+    "dust2us:news81440": {
+      "status": "posted",
+      "title": "New Lynn Vision CEO on FaZe: \"Their roster shuffle will be quite big\"",
+      "url": "https://www.dust2.us/news/81440/new-lynn-vision-ceo-on-faze-their-roster-shuffle-will-be-quite-big",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-31T11:02:52+03:00"
+    },
+    "tg:cs2news:65429": {
+      "status": "posted",
+      "title": "🇪🇺 fnatic сменили владельцев из-за проблем с финансами!  Организация была на грани банкротства из-за $60+ млн. убытков. Пришлось вынужденно ",
+      "url": "https://t.me/raiznews/65429",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-31T11:04:08+03:00"
+    },
+    "dust2us:news81446": {
+      "status": "posted",
+      "title": "GamerLegion part ways with REZ ahead of reported move to Luminosity",
+      "url": "https://www.dust2.us/news/81446/gamerlegion-part-ways-with-rez-ahead-of-reported-move-to-luminosity",
+      "source": "Dust2.us",
+      "marked_at": "2026-12-31T11:05:24+03:00"
+    },
+    "tg:cs2news:65432": {
+      "status": "skipped",
+      "title": "🇧🇷 insani стал автором лучшей карты на MVP-турнирах 2026 года  — Фелипе набил сумасшедшие 3.38 рейтинга!",
+      "url": "https://t.me/raiznews/65432",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-31T11:05:24+03:00"
+    },
+    "tg:cs2news:65428": {
+      "status": "skipped",
+      "title": "🇧🇷 Игроки FURIA оказались лучшими по фрагам с гранат в 2026-м году!",
+      "url": "https://t.me/raiznews/65428",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-31T11:05:24+03:00"
     }
   },
   "match_announcements": {

@@ -15231,6 +15231,48 @@
       "url": "https://t.me/raiznews/65439",
       "source": "Telegram / cs2news",
       "marked_at": "2026-12-31T17:05:24+03:00"
+    },
+    "hltv:hltvnews46338": {
+      "status": "posted",
+      "title": "Top 20 players of 2026: Spinx (12)",
+      "url": "https://www.hltv.org/news/46338/top-20-players-of-2026-spinx-12",
+      "source": "HLTV",
+      "marked_at": "2026-12-31T20:02:12+03:00"
+    },
+    "hltv:hltvnews46337": {
+      "status": "posted",
+      "title": "MIBR bid farewell to insani",
+      "url": "https://www.hltv.org/news/46337/mibr-bid-farewell-to-insani",
+      "source": "HLTV",
+      "marked_at": "2026-12-31T20:03:28+03:00"
+    },
+    "tg:cs2news:65453": {
+      "status": "skipped",
+      "title": "🇩🇰 Nikodeon — смелый предикт 🇪🇺 Spinx",
+      "url": "https://t.me/raiznews/65453",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-31T20:03:28+03:00"
+    },
+    "tg:cs2news:65445": {
+      "status": "skipped",
+      "title": "😉 STYKO проанализировал 7616 раундов на FACEIT с участием игроков от 2000 ELO и выявил самые эффективные позиции после установки бомбы!",
+      "url": "https://t.me/raiznews/65445",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-31T20:03:28+03:00"
+    },
+    "tg:cs2news:65443": {
+      "status": "skipped",
+      "title": "💸 CS2 принесла больше $61 млн за рождественскую неделю",
+      "url": "https://t.me/raiznews/65443",
+      "source": "Telegram / cs2news",
+      "marked_at": "2026-12-31T20:03:28+03:00"
+    },
+    "tg:cs3news:22361": {
+      "status": "skipped",
+      "title": "🔽 Более $7.7 млн призовых — подводим итоги 2026 года на ТИР-2 сцене!",
+      "url": "https://t.me/cs3news/22361",
+      "source": "Telegram / cs3news",
+      "marked_at": "2026-12-31T20:03:28+03:00"
     }
   },
   "match_announcements": {

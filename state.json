@@ -15385,6 +15385,27 @@
       "url": "https://www.hltv.org/news/46339/fear-renews-deal-at-fnatic",
       "source": "HLTV",
       "marked_at": "2027-01-01T17:13:03+03:00"
+    },
+    "dust2us:news81481": {
+      "status": "posted",
+      "title": "JBOEN returns to BIG, replacing gr1ks",
+      "url": "https://www.dust2.us/news/81481/jboen-returns-to-big-replacing-gr1ks",
+      "source": "Dust2.us",
+      "marked_at": "2027-01-01T23:01:07+03:00"
+    },
+    "tg:cs2news:65502": {
+      "status": "posted",
+      "title": "🖥 CS2 завершила год с потерей почти четверти среднего онлайна — смотрим показатели прошедшего года.",
+      "url": "https://t.me/raiznews/65502",
+      "source": "Telegram / cs2news",
+      "marked_at": "2027-01-01T23:02:22+03:00"
+    },
+    "tg:cs2news:65503": {
+      "status": "skipped",
+      "title": "✴️ Действующий чемпион мира по шахматам посетит премию 🌏 HLTV Awards в Белграде.",
+      "url": "https://t.me/raiznews/65503",
+      "source": "Telegram / cs2news",
+      "marked_at": "2027-01-01T23:02:22+03:00"
     }
   },
   "match_announcements": {

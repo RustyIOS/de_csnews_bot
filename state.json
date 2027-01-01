@@ -15364,6 +15364,27 @@
       "url": "https://t.me/raiznews/65496",
       "source": "Telegram / cs2news",
       "marked_at": "2027-01-01T17:01:03+03:00"
+    },
+    "tg:cs3news:22385": {
+      "status": "skipped",
+      "title": "❗️ 🇧🇾 gr1ks переведён на скамейку запасных 🇩🇪 BIG — ранее ходили слухи, что у игрока закончился контракт.",
+      "url": "https://t.me/cs3news/22385",
+      "source": "Telegram / cs3news",
+      "marked_at": "2027-01-01T17:10:43+03:00"
+    },
+    "hltv:hltvnews46340": {
+      "status": "posted",
+      "title": "BIG bench gr1ks",
+      "url": "https://www.hltv.org/news/46340/big-bench-gr1ks",
+      "source": "HLTV",
+      "marked_at": "2027-01-01T17:11:47+03:00"
+    },
+    "hltv:hltvnews46339": {
+      "status": "posted",
+      "title": "fear renews deal at fnatic",
+      "url": "https://www.hltv.org/news/46339/fear-renews-deal-at-fnatic",
+      "source": "HLTV",
+      "marked_at": "2027-01-01T17:13:03+03:00"
     }
   },
   "match_announcements": {

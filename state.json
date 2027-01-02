@@ -15406,6 +15406,55 @@
       "url": "https://t.me/raiznews/65503",
       "source": "Telegram / cs2news",
       "marked_at": "2027-01-01T23:02:22+03:00"
+    },
+    "dust2us:news81489": {
+      "status": "skipped",
+      "title": "Report: Wildcard set to field XotiC, daps in BLAST Bounty Season 1 NA Closed Qualifier",
+      "url": "https://www.dust2.us/news/81489/report-wildcard-set-to-field-xotic-daps-in-blast-bounty-season-1-na-closed-qualifier",
+      "source": "Dust2.us",
+      "marked_at": "2027-01-02T11:01:07+03:00"
+    },
+    "dust2us:news81483": {
+      "status": "skipped",
+      "title": "Australian fan favorite dexter retires from competition",
+      "url": "https://www.dust2.us/news/81483/australian-fan-favorite-dexter-retires-from-competition",
+      "source": "Dust2.us",
+      "marked_at": "2027-01-02T11:01:13+03:00"
+    },
+    "dust2us:news81490": {
+      "status": "posted",
+      "title": "Breaking: reck announces retirement",
+      "url": "https://www.dust2.us/news/81490/breaking-reck-announces-retirement",
+      "source": "Dust2.us",
+      "marked_at": "2027-01-02T11:01:15+03:00"
+    },
+    "dust2us:news81484": {
+      "status": "skipped",
+      "title": "Fnatic sold for $2.38 million after initially seeking $100m sale in 2025",
+      "url": "https://www.dust2.us/news/81484/fnatic-sold-for-238-million-after-initially-seeking-100m-sale-in-2025",
+      "source": "Dust2.us",
+      "marked_at": "2027-01-02T11:01:16+03:00"
+    },
+    "dust2us:news81488": {
+      "status": "skipped",
+      "title": "splawik and MAD enter free agency",
+      "url": "https://www.dust2.us/news/81488/splawik-and-mad-enter-free-agency",
+      "source": "Dust2.us",
+      "marked_at": "2027-01-02T11:01:16+03:00"
+    },
+    "hltv:hltvnews46342": {
+      "status": "skipped",
+      "title": "splawik departs Wildcard",
+      "url": "https://www.hltv.org/news/46342/splawik-departs-wildcard",
+      "source": "HLTV",
+      "marked_at": "2027-01-02T11:01:16+03:00"
+    },
+    "tg:cs2news:65508": {
+      "status": "skipped",
+      "title": "👀 2 ляма баксов за Красавчика запросили 🇪🇺 FaZe — таким слухом поделился James Banks.",
+      "url": "https://t.me/raiznews/65508",
+      "source": "Telegram / cs2news",
+      "marked_at": "2027-01-02T11:01:16+03:00"
     }
   },
   "match_announcements": {

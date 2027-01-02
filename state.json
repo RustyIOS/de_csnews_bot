@@ -15455,6 +15455,20 @@
       "url": "https://t.me/raiznews/65508",
       "source": "Telegram / cs2news",
       "marked_at": "2027-01-02T11:01:16+03:00"
+    },
+    "hltv:hltvnews46343": {
+      "status": "posted",
+      "title": "Luminosity bench AZUWU",
+      "url": "https://www.hltv.org/news/46343/luminosity-bench-azuwu",
+      "source": "HLTV",
+      "marked_at": "2027-01-02T14:11:17+03:00"
+    },
+    "tg:cs2news:65511": {
+      "status": "skipped",
+      "title": "🇧🇷 molodoy — лидер по количеству убийств с AWP в 2026 году на MVP-турнирах!",
+      "url": "https://t.me/raiznews/65511",
+      "source": "Telegram / cs2news",
+      "marked_at": "2027-01-02T14:11:18+03:00"
     }
   },
   "match_announcements": {

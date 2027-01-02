@@ -15883,10 +15883,11 @@
   "live_events": {
     "bo3:136652": {
       "seen": [
-        "match:start"
+        "match:start",
+        "match:finished"
       ],
-      "updated": "2027-01-02T15:01:17+03:00",
-      "match_status": "current",
+      "updated": "2027-01-02T15:10:48+03:00",
+      "match_status": "finished",
       "score_hold_since": "2027-01-02T15:01:17+03:00"
     }
   },
